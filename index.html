@@ -173,6 +173,71 @@ section,.contact{scroll-margin-top:clamp(48px,6vw,64px)}
 .jump span{display:inline-block;transition:transform .2s}
 .jump:hover span{transform:translateY(3px)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.jump span{transition:none}}
+
+/* 05 sample request */
+.sample{padding-block:clamp(72px,12vw,130px)}
+.sform{margin-top:clamp(32px,4.4vw,48px);display:grid;gap:clamp(14px,1.8vw,20px);max-width:880px}
+.sform .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.8vw,20px)}
+@media (max-width:640px){.sform .row2{grid-template-columns:1fr}}
+.sform label{display:grid;gap:6px;font-size:clamp(14px,1.85vw,20px);font-weight:600;color:var(--pale)}
+.sform label em{font-style:normal;color:var(--lime)}
+.sform input,.sform textarea,.sform select{font:inherit;font-size:16px;font-weight:400;letter-spacing:-.01em;color:var(--brown);background:var(--pale);border:0;border-radius:16px;padding:14px 16px;min-height:52px;width:100%}
+.sform textarea{min-height:110px;resize:vertical}
+.sform .plans2{display:flex;flex-wrap:wrap;gap:8px}
+.sform .plans2 label{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--pale);border-radius:999px;padding:10px 16px;font-weight:500;cursor:pointer;font-size:clamp(14px,1.7vw,18px)}
+.sform .plans2 input{width:auto;min-height:0;accent-color:var(--lime)}
+.sform .plans2 label:has(input:checked){background:var(--lime);color:var(--brown);border-color:var(--lime)}
+.agree{background:rgba(0,0,0,.12);border-radius:18px;padding:16px 18px;font-size:clamp(13px,1.5vw,16px);line-height:1.6;color:var(--pale)}
+.agree .ck{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-weight:600}
+.agree .ck input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:var(--lime)}
+.send{justify-self:start;font:inherit;font-weight:700;font-size:clamp(16px,2.2vw,24px);background:var(--lime);color:var(--brown);border:0;border-radius:999px;padding:.8em 1.8em;cursor:pointer;min-height:52px}
+.send:disabled{opacity:.6;cursor:wait}
+.smsg{font-size:clamp(14px,1.85vw,20px);color:var(--lime);min-height:1.5em}
+.done{display:grid;gap:12px;background:var(--pale);color:var(--brown);border-radius:clamp(24px,4vw,44px);padding:clamp(24px,4vw,44px);margin-top:clamp(32px,4.4vw,48px)}
+.done h3{font-weight:700;font-size:clamp(22px,3.68vw,40px)}
+[hidden]{display:none!important}
+.sform label>span{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.jump.ghost{background:transparent;color:var(--lime);border:2px solid var(--lime);margin-left:.4em}
+.jump.ghost:hover{background:var(--lime);color:var(--brown)}
+
+/* simplified layout */
+.intro{padding-block:clamp(40px,8vw,96px) clamp(48px,8vw,96px)}
+.hero2{font-weight:600;margin-top:clamp(28px,5vw,56px);color:var(--lime);font-size:clamp(26px,5.2vw,56px);line-height:1.3;letter-spacing:-.03em;text-wrap:balance}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);margin:clamp(24px,4vw,44px) auto 0;max-width:720px}
+.chips li{border:1.5px solid var(--lime);border-radius:20px;padding:clamp(12px,1.8vw,20px) 8px;display:grid;gap:2px}
+.chips small{font-size:clamp(12px,1.5vw,16px);color:var(--pale)}
+.chips b{font-size:clamp(17px,3vw,32px);color:var(--lime);white-space:nowrap}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:clamp(24px,4vw,40px)}
+.ctas .jump{margin-top:0}
+.jump.ghost{margin-left:0}
+.sh{font-size:clamp(28px,5vw,54px)}
+#terms{padding-block:clamp(56px,9vw,100px)}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);margin-top:clamp(24px,3.6vw,40px)}
+.quick li{border-top:2px solid var(--brown);padding-top:12px;display:grid;gap:4px}
+.quick b{font-size:clamp(17px,2.6vw,28px)}
+.quick span{font-size:clamp(13px,1.7vw,18px);line-height:1.5}
+@media (max-width:640px){.quick{grid-template-columns:1fr}}
+#terms .jump{margin-top:clamp(28px,4vw,44px)}
+.sample{padding-block:clamp(56px,9vw,100px)}
+.agree small{display:block;margin-top:8px;opacity:.85;font-size:clamp(12px,1.4vw,14px)}
+.agree .ck{margin-top:0}
+.more summary{cursor:pointer;color:var(--lime);font-weight:600;font-size:clamp(14px,1.85vw,20px);list-style:none;padding:6px 0}
+.more summary::before{content:"+ "}
+.more[open] summary::before{content:"− "}
+.moreb{display:grid;gap:clamp(14px,1.8vw,20px);margin-top:10px}
+.about{padding-block:clamp(56px,9vw,100px);background:var(--brown)}
+.about .sh{color:var(--pale)}
+.st.small{font-size:clamp(16px,2.4vw,26px);color:var(--pale);opacity:.85}
+.fold{margin-top:12px;border-radius:24px;background:var(--taupe);overflow:hidden}
+.fold>summary{cursor:pointer;list-style:none;display:flex;justify-content:flex-start;align-items:baseline;flex-wrap:wrap;gap:4px 12px;position:relative;padding-right:clamp(48px,6vw,72px)!important;padding:clamp(16px,2.4vw,26px) clamp(18px,3vw,32px);font-weight:700;font-size:clamp(16px,2.4vw,26px);color:var(--pale)}
+.fold>summary span{font-weight:500;font-size:.7em;color:var(--lime);white-space:nowrap}
+.fold>summary::-webkit-details-marker,.more summary::-webkit-details-marker{display:none}
+.fold>summary::after{position:absolute;right:clamp(18px,3vw,32px);top:50%;transform:translateY(-50%);content:"+";font-weight:400;color:var(--lime);font-size:1.3em;line-height:1}
+.fold[open]>summary::after{content:"−"}
+.fold>section{padding-block:clamp(32px,5vw,56px)}
+.fold .sh b{display:none}
+.fold .vision,.fold .content{padding-block:clamp(24px,4vw,48px)}
 </style>
 </head>
 <body>
@@ -180,45 +245,120 @@ section,.contact{scroll-margin-top:clamp(48px,6vw,64px)}
 
 <nav class="snav" aria-label="섹션 바로가기">
   <ul>
-    <li><a href="#vision">VISION</a></li>
-    <li><a href="#why">WHY</a></li>
-    <li><a href="#content">CONTENT</a></li>
     <li><a href="#terms">공구 조건</a></li>
-    <li><a href="#contact">CONTACT</a></li>
+    <li><a href="#sample">샘플 신청</a></li>
+    <li><a href="#about">더 알아보기</a></li>
+    <li><a href="#contact">연락처</a></li>
   </ul>
 </nav>
 
 <header class="intro">
   <div class="in">
     <p class="aap">All about positive</p>
-    <img class="logo" src="logo.svg" width="796" height="145" alt="Grainpositive">
+    <img class="logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzk2IiBoZWlnaHQ9IjE0NSIgdmlld0JveD0iMCAwIDc5NiAxNDUiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGZpbGw9IiNEOUYxNDUiPgo8cGF0aCBkPSJNMCA1OS40NjI4QzAgMjUuOTAzMiAyMC4zMTI3IDAgNTUuMDc2NyAwQzY2LjAyNTQgMCA3MS41ODk4IDEuMzU5NTYgNzYuMDI4NyAxLjUyOTVDODEuNzgyMiAxLjc1MzEyIDgxLjAzNDkgMC41NjM1MDEgODMuMDE1NyAwLjU1NDU1N0M4My44MDgxIDAuNTU0NTU3IDg0LjIzMTMgMC44MzE4MzUgODQuMjg1MyAyLjIyNzE3Qzg0LjU0NjQgOS4yNTc1MiA4NS4wNDE2IDE2LjI3ODkgODUuNjI2OSAyMy4yODI0Qzg1LjkyNCAyNi44MTU1IDg2LjQ1NTIgMzAuNDAyMiA4Ni41NjMzIDMzLjk0NDJDODYuNTk5MyAzNS4xNTE3IDg2LjI5MzIgMzguOTI2MyA4NC40MjAzIDM2Ljg0MjNDODMuMzkzOSAzNS42OTc0IDgzLjA5NjggMzMuNjY3IDgyLjgyNjcgMzIuMjA5QzgxLjEyNDkgMjMuMDU4OCA3OS4wODEgMTIuMDg0IDcwLjY4MDQgNi41Mjk0NkM2NS41NjYyIDMuMTU3NCA1OS4xNTU1IDIuNDc3NjIgNTMuMTY3OSAyLjUwNDQ1QzI0LjI4MzUgMi42NjU0NSAxMC40NzE1IDI4LjgxOTEgMTAuNDcxNSA1My44OTA0QzEwLjQ3MTUgODEuNjAwNCAyMS44OTc0IDExMy42MyA1OS4zNjI2IDExMy42M0M3Mi44NTA0IDExMy42MyA4MC44MTg4IDEwNC44MzggODAuOTQ0OCA5OS4wMDYzQzgwLjk0NDggOTkuMDA2MyA4MC45NDQ4IDcwLjc1MDcgODAuOTQ0OCA3MC43NDE4QzgwLjk0NDggNTguNjY2NyA2NS4xODgxIDU4LjIzNzQgNTYuNDE4MyA1OC4yMzc0QzU1LjM1NTggNTguMjM3NCA1MC4zMTM3IDU4Ljc4MyA1MC4zMTM3IDU3LjIzNTZDNTAuMzEzNyA1Ni40MDM4IDUxLjEwNiA1Ni4xMTc2IDUzLjQ5MiA1Ni4xMTc2QzcwLjMyMDMgNTYuMTE3NiA4Ny4xMzk1IDU2LjExNzYgMTAzLjk2OCA1Ni4xMTc2QzEwNS4zOTkgNTYuMTE3NiAxMDUuODc3IDU2LjM5NDkgMTA1Ljg3NyA1Ny4yMzU2QzEwNS44NzcgNTcuOTMzMyAxMDUuMzk5IDU4LjIxMDYgMTA0LjEzIDU4LjIxMDZDOTkuMDk2NyA1OC4yMTA2IDkzLjIzNTEgNTguNzY1MSA5MS4xNTUyIDY0LjA5NkM4OS40NDQ1IDY4LjQ2OTkgODkuODk0NyA3NC4xMzE3IDg5Ljg0OTcgNzguNzQ3MUM4OS43Nzc3IDg1LjUzNTkgODkuNTc5NiA5Mi45NTk4IDkxLjA1NjIgOTkuNjMyNEM5MS40MzQ0IDEwMS4zNSA5Mi4yMjY3IDEwMy4xMzkgOTEuODAzNSAxMDQuOTE5QzkxLjM0NDMgMTA2Ljc1MiA4OS4zMTg1IDEwOC4xMTIgODcuODA1OCAxMDkuMDc4Qzc5LjMzMzIgMTE0LjQ2MiA2OC40NjU1IDExNS43NDEgNTguNjE1MiAxMTUuODY3QzU4LjM0NTEgMTE1Ljg2NyA1OC4wNjYgMTE1Ljg2NyA1Ny43OTU5IDExNS44NjdDMTguOTA4MSAxMTUuODY3IDAuMDE4MDA3OCA5MC4yNDA3IDAuMDE4MDA3OCA1OS40NzE3TDAgNTkuNDYyOFoiLz4KPHBhdGggZD0iTTEwNi45NzUgMTE0LjMyOEMxMDUuNTQ0IDExNC4zMjggMTA1LjA2NiAxMTQuMDUxIDEwNS4wNjYgMTEzLjIxQzEwNS4wNjYgMTEyLjM2OSAxMDUuNTQ0IDExMi4wOTIgMTA2LjgxMyAxMTIuMDkyQzExNi4zMzkgMTEyLjA5MiAxMjEuMjU1IDExMC4yODUgMTIxLjQxNyA5OS41NjA4VjU1LjI3NjhDMTIxLjQxNyA0NS45NDc3IDExOC43MTYgNDUuODA0NiAxMTYuMzM5IDQ1LjgwNDZDMTEyLjIxNiA0NS44MDQ2IDEwNy4xMzcgNDYuNjM2NCAxMDUuNTQ0IDQ2LjkyMjZDMTA0LjI3NCA0Ny4wNjU3IDEwMy43OTcgNDYuNzc5NSAxMDMuNzk3IDQ1Ljk0NzdDMTAzLjc5NyA0NS4zOTMxIDEwNC40MzYgNDUuMTE1OSAxMDUuNzA2IDQ0LjgyOTZDMTEzLjMyMyA0My40MzQzIDEyNi4xODEgMzguMDA1IDEyOC44ODIgMzguMDA1QzEzMC42MjggMzguMDA1IDEzMS4xMDYgMzkuNDAwMyAxMzEuMTA2IDQwLjM3NTNDMTMxLjEwNiA0Mi4wNDc5IDEzMC42MjggNDQuODI5NiAxMzAuMzEzIDQ4LjMwOUMxMzAuMTUxIDUxLjUxMTEgMTMxLjI2OCA1MS43ODg0IDEzMi44NTIgNDguODYzNkMxMzcuNzY5IDQxLjIwNzEgMTQyLjg1NiAzOC4wMDUgMTQ5LjIwMyAzOC4wMDVDMTU0LjQ0NCAzOC4wMDUgMTU3LjEzNiA0MC4yMzIyIDE1Ny4xMzYgNDMuNTc3NEMxNTcuMTM2IDQ3Ljg5NzYgMTU0LjEyIDQ5Ljg0NzUgMTUxLjQxOCA0OS44NDc1QzE0NS44NjMgNDkuODQ3NSAxNDcuMTMzIDQ1LjM5MzEgMTQxLjg5MiA0NS4zOTMxQzEzNi42NTIgNDUuMzkzMSAxMzAuMTUxIDUzLjA0OTYgMTMwLjE1MSA2Mi4xMDE0Vjk5LjU2MDhDMTMwLjE1MSAxMTAuMjg1IDEzOS44MyAxMTIuMDkyIDE1Mi4wNTggMTEyLjA5MkMxNTMuOTY2IDExMi4wOTIgMTU0LjU5NyAxMTIuMzY5IDE1NC41OTcgMTEzLjIxQzE1NC41OTcgMTE0LjA1MSAxNTMuOTU3IDExNC4zMjggMTUxLjc0MyAxMTQuMzI4QzE0NS41NDggMTE0LjMyOCAxMzQuNzYxIDExMy42MyAxMjYuOTgyIDExMy42M0gxMjMuNDg4QzExOC4yNDggMTEzLjYzIDExMi41NCAxMTQuMzI4IDEwNi45ODQgMTE0LjMyOEgxMDYuOTc1WiIvPgo8cGF0aCBkPSJNMTYyLjA3OSA5OS45NzQzQzE2Mi4wNzkgODUuOTE4NCAxNzguNjkxIDc3LjA2MjMgMTk0LjgyNyA2OS44OTQ1QzE5OC4xNDcgNjguNDg2MiAyMDAuODQgNjQuODMgMjAwLjg0IDYxLjU5ODFWNjAuMDU0NEMyMDAuODQgNDUuMDE0NSAxOTQuMzUxIDQwLjA5NDUgMTg2LjI4MyA0MC4wOTQ1QzE3OS4xNjYgNDAuMDk0NSAxNzUuMzcgNDMuNjA2MiAxNzUuMzcgNDkuMDg1OUMxNzUuMzcgNTMuNzI2MSAxNzcuNzM5IDU2LjEwOTQgMTc3LjczOSA2MC4xODk4QzE3Ny43MzkgNjMuNDIxNyAxNzUuNjg0IDY1LjUzNDIgMTcyLjIwMiA2NS41MzQyQzE2Ny45MyA2NS41MzQyIDE2NS4yMzggNjEuMTczOCAxNjUuMjM4IDU2LjY3ODFDMTY1LjIzOCA0NS41NzQyIDE3NS42NzUgMzcuNTY2OCAxODguOTY2IDM3LjU2NjhDMjAwLjgzMSAzNy41NjY4IDIxMC4zMjYgNDMuNjE1MiAyMTAuMzI2IDU4Ljc5MDZDMjEwLjMyNiA3My4xMjYzIDIwOS41MzYgODcuNjA2NSAyMDkuNTM2IDEwMS45NDJDMjA5LjUzNiAxMDguNTUgMjExLjc1MyAxMTAuMjM5IDIxNC41OTggMTEwLjIzOUMyMTcuMTI4IDExMC4yMzkgMjIxLjQgMTA3LjQzMSAyMjUuMDM1IDk2LjE4MjdDMjI1LjE5NyA5NS4xOTg3IDIyNS41MTEgOTQuOTE4OSAyMjYuMTM5IDk0LjkxODlDMjI2Ljc2NyA5NC45MTg5IDIyNy4wOSA5NS4zNDMyIDIyNi43NzYgOTYuNDYyNkMyMjIuODE4IDEwOS44MTQgMjE5LjE4NCAxMTYuMjc4IDIxMC42NCAxMTYuMjc4QzIwMy44MzcgMTE2LjI3OCAxOTcuNTEgMTExLjc4MiAyMDAuMzU1IDEwMS4zODNDMjAwLjk5MiA5OS4xMzQ3IDE5OC43NzYgOTkuMTM0NyAxOTcuNTEgMTAxLjEwM0MxOTAuNTQ2IDExMi43NjYgMTg3LjA3MyAxMTYuMjc4IDE3OC4yMDYgMTE2LjI3OEMxNjcuOTIxIDExNi4yNzggMTYyLjA3IDEwOC45NjYgMTYyLjA3IDk5Ljk3NDNIMTYyLjA3OVpNMTgyLjE2NCAxMDguOTY2QzE5Mi4yODcgMTA4Ljk2NiAyMDAuODMxIDk4LjE0MTcgMjAwLjgzMSA4Mi42ODY1Vjc1LjIzODhDMjAwLjgzMSA3MS44NjI1IDE5OC4xMzggNzAuNDYzMiAxOTQuODE4IDcxLjg2MjVDMTgwLjU3NSA3OC4xOTA4IDE3MS4yNDIgODUuOTE4NCAxNzEuMjQyIDk2Ljc0MjRDMTcxLjI0MiAxMDMuMjA2IDE3NC40MSAxMDguOTY2IDE4Mi4xNTUgMTA4Ljk2NkgxODIuMTY0WiIvPgo8cGF0aCBkPSJNMjYzLjg1MyAxMTIuMjU5QzI2NS4xMzMgMTEyLjI1OSAyNjUuNjE0IDExMi41MzYgMjY1LjYxNCAxMTMuMzc0QzI2NS42MTQgMTE0LjIxMyAyNjUuMTMzIDExNC40ODkgMjYzLjY4OSAxMTQuNDg5QzI1OS41MzEgMTE0LjQ4OSAyNTIuMzIyIDExMy43OTMgMjQ2Ljg4MyAxMTMuNzkzSDI0Mi41NjFDMjM2Ljc5NiAxMTMuNzkzIDIzMC41NTggMTE0LjQ4OSAyMjQuNDc1IDExNC40ODlDMjIyLjg3NyAxMTQuNDg5IDIyMi4zOTYgMTE0LjIxMyAyMjIuMzk2IDExMy4zNzRDMjIyLjM5NiAxMTIuNTM2IDIyMi44NzcgMTEyLjI1OSAyMjQuMzIgMTEyLjI1OUMyMzQuNzI2IDExMi4yNTkgMjQwLjE2NCAxMTAuNDU4IDI0MC4zMjggOTkuNzYzVjU1LjQ2ODdDMjQwLjMyOCA0Ni4xNjU2IDIzNy42MDQgNDYuMDIyOSAyMzUuMjA3IDQ2LjAyMjlDMjMxLjA0OCA0Ni4wMjI5IDIyNS45MjcgNDYuODUyNCAyMjQuMzIgNDcuMTM3OEMyMjMuMDQgNDcuMjgwNiAyMjIuNTU5IDQ3LjEzNzggMjIyLjU1OSA0Ni4xNjU2QzIyMi41NTkgNDUuNjEyNiAyMjMuMjA0IDQ1LjMzNjEgMjI0LjQ4NCA0NS4wNTA3QzIzMi4xNjUgNDMuNjU5MiAyNDUuMTMxIDM4LjI0NTEgMjQ3Ljg1NSAzOC4yNDUxSDI0OC4wMThDMjQ5LjI5OCAzOC4yNDUxIDI1MC4yNjEgMzkuMDc0NiAyNTAuMjYxIDQwLjg4NTNDMjUwLjI2MSA1Mi4xMzI4IDI0OS4xNDQgNjQuNjI5IDI0OS4xNDQgNzYuNzE1Vjk5Ljc2M0MyNDkuMTQ0IDExMC40NTggMjU1LjcwOCAxMTIuMjU5IDI2My44NzEgMTEyLjI1OUgyNjMuODUzWk0yNDIuNTYxIDguOTQ0NDZDMjQ3LjA0NiA4Ljk0NDQ2IDI1MC4yNDIgMTEuNDQxOSAyNTAuMjQyIDE1LjMzMDhDMjUwLjI0MiAxOC45NDMyIDI0Ny4wMzcgMjEuNDQwNyAyNDIuNTYxIDIxLjQ0MDdDMjM4LjA4NSAyMS40NDA3IDIzNS4zNjEgMTguOTQzMiAyMzUuMzYxIDE1LjMzMDhDMjM1LjM2MSAxMS40NDE5IDIzOC4yMzkgOC45NDQ0NiAyNDIuNTYxIDguOTQ0NDZaIi8+CjxwYXRoIGQ9Ik0yNjQuOTk0IDExNC40ODlDMjYzLjM5NSAxMTQuNDg5IDI2Mi45MTQgMTE0LjIxIDI2Mi45MTQgMTEzLjM2MkMyNjIuOTE0IDExMi41MTUgMjYzLjM5NSAxMTIuMjM1IDI2NC44NCAxMTIuMjM1QzI3NS4yNTEgMTEyLjIzNSAyODAuNjkzIDExMC40MTUgMjgwLjg1NyA5OS42MDU5VjU0Ljk3NDFDMjgwLjg1NyA0NS41NzE4IDI3OC4xMzEgNDUuNDI3NiAyNzUuNzMzIDQ1LjQyNzZDMjcxLjU3MiA0NS40Mjc2IDI2Ni40NDggNDYuMjY2IDI2NC44NCA0Ni41NTQ0QzI2My41NTkgNDYuNjk4NyAyNjMuMDc3IDQ2LjQxMDIgMjYzLjA3NyA0NS41NzE4QzI2My4wNzcgNDUuMDEyOSAyNjMuNzIyIDQ0LjczMzUgMjY1LjAwMyA0NC40NDVDMjcyLjY4OSA0My4wMzg3IDI4NS42NjMgMzcuNTY2OCAyODguMzg4IDM3LjU2NjhIMjg4LjU1MkMyOTAuMzE0IDM3LjU2NjggMjkwLjc5NiAzOC45NzMxIDI5MC43OTYgMzkuOTU1N0MyOTAuNzk2IDQxLjQ5NzIgMjkwLjMxNCA0NC4xNjU1IDI5MC4xNTEgNDYuODMzOUMyODkuODMzIDUwLjA2MTEgMjkxLjQzMiA1MC42MiAyOTMuODMgNDguMDk1OUMzMDAuNTUzIDQxLjIxNzcgMzA3LjQ0IDM3LjU2NjggMzE0LjQ5IDM3LjU2NjhDMzI1Ljg2NSAzNy41NjY4IDMzMC41MDcgNDUuMTQ4MSAzMzAuNTA3IDU2LjUxNTdWOTkuNTk2OUMzMzAuNTA3IDExMC40MDYgMzM3LjU1NyAxMTIuMjI2IDM0Ni41MjQgMTEyLjIyNkMzNDcuODA1IDExMi4yMjYgMzQ4LjQ1IDExMi41MDYgMzQ4LjQ1IDExMy4zNTNDMzQ4LjQ1IDExNC4yMDEgMzQ3LjgwNSAxMTQuNDggMzQ2LjM3IDExNC40OEMzNDEuNzI3IDExNC40OCAzMzMuODc4IDExMy43NzcgMzI4LjEwOSAxMTMuNzc3SDMyNC4xMDJDMzE4LjgxNSAxMTMuNzc3IDMxNC4xNzIgMTE0LjA1NiAzMDkuMjEyIDExNC4yMDFIMzAzLjc3QzI5OC4xNjQgMTE0LjA1NiAyOTIuNTU4IDExMy43NzcgMjg3LjI3MSAxMTMuNzc3SDI4My4xMUMyNzcuMzQxIDExMy43NzcgMjcxLjA5OSAxMTQuNDggMjY1LjAxMiAxMTQuNDhMMjY0Ljk5NCAxMTQuNDg5Wk0zMDYuNDc3IDExMi4zOEMzMTkuNDUxIDExMS45NTYgMzIxLjY5NSAxMDcuMzMxIDMyMS42OTUgOTcuMjI2VjU2LjY2ODlDMzIxLjY5NSA0OC4xMDUgMzE3Ljg1MiA0NC4zMTg4IDMxMC4wMDIgNDQuMzE4OEMzMDAuNzE3IDQ0LjMxODggMjg5LjY2IDQ5Ljc5MDcgMjg5LjY2IDU5LjE5M1Y5Ny4yMjZDMjg5LjY2IDEwNi45MDggMjkxLjc0MSAxMTEuOTY1IDMwNi40NzcgMTEyLjM4WiIvPgo8cGF0aCBkPSJNMzMwLjIxNyAxNDQuODkxQzMyOS4xMTUgMTQ0Ljg5MSAzMjguNjQxIDE0NC42MTUgMzI4LjY0MSAxNDMuNzc1QzMyOC42NDEgMTQyLjkzNiAzMjkuMTE1IDE0Mi42NTkgMzMwLjIxNyAxNDIuNjU5QzMzOC43NDEgMTQyLjY1OSAzNDQuNDI3IDE0MC45ODkgMzQ4LjA1NCAxMzAuODQ2TDM3My43OCA1OS44MTI0QzM3NC4yNTQgNTguNDE5NSAzNzMuNjE5IDU4LjAwODcgMzcyLjM1NiA1OS4xMTU5QzM2OC4yNTUgNjMuNTYyOCAzNjEuOTQyIDY4LjQyOTMgMzUyLjQ2OCA3NC42ODg4QzM0OS40NjkgNzYuNzY5MyAzNDguNTE5IDczLjcxNTUgMzUwLjI1NyA3Mi40NjUzQzM2NC40NjcgNjMuNzA1NiAzNzAuMzA2IDU3LjMxMjIgMzc2Ljc4IDUxLjQ3MjRDMzc4LjY3OCA0NC44MDIyIDM4MC43MjggMzguMTIzIDM4Mi43NzkgMzAuNjIyM0MzODQuMzU1IDI1LjA1OTMgMzg2LjQwNiAyMy4yNTU2IDM4OS4wOTIgMjMuMjU1NkMzOTMuMzU0IDIzLjI1NTYgMzkzLjM1NCAyNy4yODI4IDM5Mi43MTggMzAuMzQ1NUMzOTEuNDU2IDM2LjMyODIgMzg1LjkzMSA0Ni42MDU5IDM4My43MTkgNTIuNTg4NkwzNzguMzU2IDY3LjU5ODhDMzc3Ljg4MSA2OC45OTE4IDM3OC4wNDIgNjkuODIyMyAzNzguODMgNjkuODIyM0MzNzkuNDY2IDY5LjgyMjMgMzgwLjA5MyA2OS41NDU0IDM4MS4wNDIgNjcuODc1N0MzODkuNDA1IDU0LjI0OTQgNDAxLjcxOCAzOC42ODU2IDQxMi4yOTMgMzguNjg1NkM0MTkuNTU1IDM4LjY4NTYgNDIzLjE4MSA0NS4yMjE4IDQyMy4xODEgNTUuMjMxN0M0MjMuMTgxIDc5LjE0NDUgNDAwLjc2OCAxMTQuNzI4IDM4MC40MDYgMTE0LjcyOEMzNzQuNDA3IDExNC43MjggMzY5LjE5NSAxMTEuMzg4IDM2Ny40NTggMTA4LjMzNUMzNjYuODIyIDEwNy4yMTggMzY1Ljg4MiAxMDcuMjE4IDM2NS4yNDYgMTA4Ljg4OEwzNTcuMzU3IDEzMC44NTRDMzUzLjczMSAxNDEuMDA3IDM2Mi41NjkgMTQyLjY2OCAzNzUuMDMzIDE0Mi42NjhDMzc2LjkzMiAxNDIuNjY4IDM3Ny43MiAxNDIuOTQ1IDM3Ny43MiAxNDMuNzg0QzM3Ny43MiAxNDQuNjI0IDM3Ni45MzIgMTQ0LjkgMzc0Ljg4MSAxNDQuOUMzNjguNDA3IDE0NC45IDM1Ny4zNTcgMTQ0LjIwNCAzNDkuMzA3IDE0NC4yMDRIMzQ1LjIwNkMzNDAuNDY5IDE0NC4yMDQgMzM1LjI1OCAxNDQuOSAzMzAuMjA4IDE0NC45TDMzMC4yMTcgMTQ0Ljg5MVpNMzgxLjIwMyAxMTEuNjY1QzM5Ni4wNCAxMTEuNjY1IDQxMy43MTcgNzguNzE1OSA0MTMuNzE3IDU3LjMxMjJDNDEzLjcxNyA1MC4yMjIzIDQxMi40NTQgNDYuMDUyMyA0MDcuNzE3IDQ2LjA1MjNDMzk3LjE0MiA0Ni4wNTIzIDM3OC42NjkgNjkuMjY4NiAzNzEuNTY4IDkwLjgxNTJMMzcwLjQ2NyA5NC4wMTE5QzM2OC4yNTUgMTAwLjk1OSAzNzIuODMxIDExMS42NjUgMzgxLjIwMyAxMTEuNjY1WiIvPgo8cGF0aCBkPSJNNDI0Ljk4MyA5NC4yMzY3QzQyNC45ODMgNjcuODA5NyA0NDcuOTY2IDM4LjQ2MTMgNDY5LjE4MyAzOC40NjEzQzQ4MC45ODYgMzguNDYxMyA0ODguMDExIDQ3LjIyNTYgNDg4LjAxMSA2MC4xNjIyQzQ4OC4wMTEgODYuNDQ2MiA0NjQuODc0IDExNS4zODQgNDQzLjQ5NCAxMTUuMzg0QzQzMS42OTEgMTE1LjM4NCA0MjQuOTgzIDEwNy4xODIgNDI0Ljk4MyA5NC4yNDU3Vjk0LjIzNjdaTTQ0Ni4zNjQgMTExLjYyMkM0NjAuODgzIDExMS42MjIgNDc3Ljk1NCA4Mi45NzA5IDQ3Ny45NTQgNTkuNDY1M0M0NzcuOTU0IDQ5Ljg3MDEgNDc0Ljc1OSA0Mi4yMTM2IDQ2Ni4zMDQgNDIuMjEzNkM0NTEuNzg2IDQyLjIxMzYgNDM0Ljg2OCA3MS40MTkxIDQzNC44NjggOTQuNzkwN0M0MzQuODY4IDEwNC4zODYgNDM3LjkgMTExLjYyMiA0NDYuMzU0IDExMS42MjJINDQ2LjM2NFoiLz4KPHBhdGggZD0iTTQ4NC40MDggOTkuNjk2QzQ4NC40MDggOTYuNzc5NiA0ODYuMTQ2IDk0LjAwNiA0ODkuNjIxIDk0LjAwNkM0OTIuNDYgOTQuMDA2IDQ5My44ODQgOTYuMDg0IDQ5NC4xOTcgOTkuMTQzQzQ5NC42NzIgMTA3LjE5NiA1MDEuMTQ3IDExMi4zMzQgNTA4LjcyNSAxMTIuMzM0QzUxNy40MTIgMTEyLjMzNCA1MjAuMDkgMTA2LjM2NyA1MjAuMDkgOTguNTkwMUM1MjAuMDkgOTMuNzI5NSA1MTguMTkxIDg5Ljg0MSA1MTQuODc4IDg0Ljk4MDRMNTEwLjE0IDc3Ljg5OTFDNTA0LjMgNjkuNDI2NSA1MDEuNDUyIDY0LjI4OTQgNTAxLjQ1MiA1OC4xODAyQzUwMS40NTIgNDYuNjU3NCA1MTIuMTkxIDM4LjQ2MTMgNTI0Ljk4IDM4LjQ2MTNDNTM1Ljg3MSAzOC40NjEzIDU0Mi4wMzMgNDUuNjc2NCA1NDIuMDMzIDUxLjA5ODlDNTQyLjAzMyA1NS4yNjM4IDUzOS42NjkgNTYuNjU1MSA1MzYuOTgyIDU2LjY1NTFDNTM0LjQ1NiA1Ni42NTUxIDUzMi40MDUgNTQuOTg3NCA1MzIuMjQ0IDUyLjA3MUM1MzEuOTMgNDUuOTYxOCA1MjcuOTgxIDQxLjY1NDEgNTIxLjUwNSA0MS42NTQxQzUxNC4wOCA0MS42NTQxIDUwOS42NjUgNDYuMDk1NiA1MDkuNjY1IDUzLjg3MjVDNTA5LjY2NSA1OC40NTY3IDUxMS41NjQgNjIuNjIxNiA1MTUuMzUyIDY4LjAzNTJMNTIwLjA5IDc1LjExNjVDNTI2LjI1MiA4My45OTk0IDUyOC4zMDMgODguODYgNTI4LjMwMyA5NC42OTI3QzUyOC4zMDMgMTA2LjkxMSA1MTguNTE0IDExNS4zODQgNTA1LjQxMSAxMTUuMzg0QzQ5Mi4zMDggMTE1LjM4NCA0ODQuNDA4IDEwNy43NDkgNDg0LjQwOCA5OS42OTZaIi8+CjxwYXRoIGQ9Ik01NjMuODkzIDQ3LjExOTdDNTYwLjI1NyA0Ny4xMTk3IDU1My40NTEgNTIuNjU0NSA1NDIuNjg3IDcyLjE1NTNDNTQxLjczNSA3My44MTY2IDU0MS4xMDcgNzQuMzY3NCA1NDAuMTU1IDc0LjM2NzRDNTM5LjIwMyA3NC4zNjc0IDUzOS4wNTEgNzMuOTQ5OSA1MzkuODQxIDcyLjI5NzRDNTQ4LjU0OSA1Ni4yNTI2IDU1OS43ODEgMzguODIxOSA1NjkuNDQxIDM4Ljk2NEM1NzUuNzcxIDM5LjEwNjIgNTc2Ljg4NCA0Mi4wMDI0IDU3Ni43MjIgNDUuNDY3MkM1NzYuNzIyIDQ4LjM3MjQgNTc1LjYxOCA1MS42OTUgNTczLjU1MyA1Ni44MTIzTDU1Ny43MjUgOTYuMjMxM0M1NTUuMTkzIDEwMi40NTkgNTU1LjAzMiAxMDYuMTkgNTU4LjUxNSAxMDYuMTlDNTYyLjMxMyAxMDYuMzMzIDU2Ny44NTIgMTAwLjc5OCA1NzguNDU1IDgxLjE1NDlDNTc5LjU2IDc5LjQ5MzYgNTgwLjAzNSA3OC45NDI4IDU4MC45ODcgNzkuMDc2QzU4MS45MzkgNzkuMDc2IDU4Mi4yNTMgNzkuNDkzNiA1ODEuMzAxIDgxLjE1NDlDNTcyLjc1NCA5Ny4xOTk3IDU2Mi42MjcgMTE0LjYzIDU1Mi45NzYgMTE0LjQ4OEM1NDYuNzk5IDExNC4zNDYgNTQ1LjUzMyAxMTEuNDUgNTQ1LjY5NCAxMDcuODUyQzU0NS42OTQgMTA1LjA4OSA1NDYuNzk5IDEwMS42MjQgNTQ4Ljg2NCA5Ni42NDg5TDU2NC42OTIgNTcuMjI5OUM1NjcuMjI0IDUwLjg2ODggNTY3LjM4NSA0Ny4yNzA3IDU2My45MDIgNDcuMTI4Nkw1NjMuODkzIDQ3LjExOTdaTTU4MC4zNTkgOC45NDQ0NkM1ODQuOTQ2IDguOTQ0NDYgNTg3Ljk1NCAxMS40MzIgNTg3Ljk1NCAxNS41ODA5QzU4Ny45NTQgMTkuNzI5OCA1ODQuOTQ2IDIyLjIxNzQgNTgwLjM1OSAyMi4yMTc0QzU3NS43NzEgMjIuMjE3NCA1NzIuNDQ5IDE5LjU4NzcgNTcyLjQ0OSAxNS41ODA5QzU3Mi40NDkgMTEuNTc0MiA1NzUuNjE4IDguOTQ0NDYgNTgwLjM1OSA4Ljk0NDQ2WiIvPgo8cGF0aCBkPSJNNTk1LjExNSAxMDQuMDg4QzU5NS4xMTUgMTA2LjQ1IDU5Ni4zODggMTA4LjEwOCA1OTkuODg5IDEwOC4xMDhDNjA2Ljg5MSAxMDguMTA4IDYxNS42MzUgOTguMzkzMyA2MjQuNzA0IDgxLjE5MjNDNjI1LjE4MyA4MC4zNjM0IDYyNS44MTQgODAuMDc4MiA2MjYuMjkyIDgwLjA3ODJDNjI3LjA4NyA4MC4wNzgyIDYyNy43MjcgODAuOTA3MSA2MjcuMDg3IDgyLjAyMTJDNjE4LjY1OCA5OS4yMjIyIDYwNS43NzIgMTE0LjQ4OSA1OTMuMzY1IDExNC40ODlDNTg3LjYzNSAxMTQuNDg5IDU4NS4yNTIgMTExLjAyMiA1ODUuMjUyIDEwNi40NDFDNTg1LjI1MiAxMDMuOTQ2IDU4Ni4wNDcgMTAxLjAzMSA1ODcuMzE5IDk4LjExN0w2MDcuODM5IDQ1Ljk0MzZDNjA4LjYzMyA0NC4xNDMyIDYwOC4xNTUgNDIuODk1NSA2MDUuNDU3IDQyLjg5NTVINTk1LjQzMUM1OTQuNDc1IDQyLjg5NTUgNTkzLjk5NiA0Mi4zNDI5IDU5My45OTYgNDEuOTI0QzU5My45OTYgNDEuMzcxNSA1OTQuNzkxIDQwLjY3NjMgNTk2LjA2MyA0MC42NzYzQzYxMC44NTMgNDAuNjc2MyA2MTYuNzQ1IDM1LjY4NTMgNjIzLjEwNyAyMy4zMzI3QzYyMy40MjMgMjIuNjM3NSA2MjQuMjE3IDIyLjM2MTIgNjI0Ljg1OCAyMi4zNjEyQzYyNS42NTIgMjIuMzYxMiA2MjYuMTMgMjIuNzgwMSA2MjUuOTY4IDIzLjMzMjdMNjIwLjcxNiAzNi4yMzc5QzYxOS43NTkgMzguODc2IDYxOS45MjIgNDAuODE4OSA2MjMuMjYxIDQwLjgxODlDNjI4LjE4NyA0MC44MTg5IDYzMi45NjEgMzkuNzA0OCA2MzYuNDYyIDM5LjcwNDhDNjM3LjczNSAzOS43MDQ4IDYzOC4zNzUgNDAuNTMzNyA2MzguMzc1IDQxLjIyODlDNjM4LjM3NSA0Mi4wNTc3IDYzNy40MTkgNDMuMDI5MiA2MzUuNjY4IDQzLjAyOTJINjIyLjE1MUM2MjAuMDg0IDQzLjAyOTIgNjE4LjAxOCA0My43MjQzIDYxNy4wNjEgNDYuMjE5OEw1OTYuODU3IDk3Ljg0MDhDNTk2LjA2MyA5OS43ODM3IDU5NS4xMDYgMTAyLjQyMiA1OTUuMTA2IDEwNC4wODhINTk1LjExNVoiLz4KPHBhdGggZD0iTTY1My40OSA0Ny4xMTk3QzY0OS43ODYgNDcuMTE5NyA2NDIuODU0IDUyLjY1NDUgNjMxLjg4OCA3Mi4xNTUzQzYzMC45MTggNzMuODE2NiA2MzAuMjc4IDc0LjM2NzQgNjI5LjMwOSA3NC4zNjc0QzYyOC4zMzkgNzQuMzY3NCA2MjguMTg0IDczLjk0OTkgNjI4Ljk4OCA3Mi4yOTc0QzYzNy44NiA1Ni4yNTI2IDY0OS4zMDIgMzguODIxOSA2NTkuMTQzIDM4Ljk2NEM2NjUuNTkxIDM5LjEwNjIgNjY2LjcyNSA0Mi4wMDI0IDY2Ni41NiA0NS40NjcyQzY2Ni41NiA0OC4zNzI0IDY2NS40MzUgNTEuNjk1IDY2My4zMzIgNTYuODEyM0w2NDcuMjA3IDk2LjIzMTNDNjQ0LjYyOCAxMDIuNDU5IDY0NC40NjMgMTA2LjE5IDY0OC4wMTIgMTA2LjE5QzY1MS44ODEgMTA2LjMzMyA2NTcuNTI0IDEwMC43OTggNjY4LjMyNSA4MS4xNTQ5QzY2OS40NSA3OS40OTM2IDY2OS45MzUgNzguOTQyOCA2NzAuOTA0IDc5LjA3NkM2NzEuODc0IDc5LjA3NiA2NzIuMTk0IDc5LjQ5MzYgNjcxLjIyNSA4MS4xNTQ5QzY2Mi41MTggOTcuMTk5NyA2NTIuMjAxIDExNC42MyA2NDIuMzY5IDExNC40ODhDNjM2LjA3NyAxMTQuMzQ2IDYzNC43ODcgMTExLjQ1IDYzNC45NTIgMTA3Ljg1MkM2MzQuOTUyIDEwNS4wODkgNjM2LjA3NyAxMDEuNjI0IDYzOC4xOCA5Ni42NDg5TDY1NC4zMDQgNTcuMjI5OUM2NTYuODg0IDUwLjg2ODggNjU3LjA0OCA0Ny4yNzA3IDY1My41IDQ3LjEyODZMNjUzLjQ5IDQ3LjExOTdaTTY3MC4yNTUgOC45NDQ0NkM2NzQuOTI5IDguOTQ0NDYgNjc3Ljk5MyAxMS40MzIgNjc3Ljk5MyAxNS41ODA5QzY3Ny45OTMgMTkuNzI5OCA2NzQuOTI5IDIyLjIxNzQgNjcwLjI1NSAyMi4yMTc0QzY2NS41ODEgMjIuMjE3NCA2NjIuMTk3IDE5LjU4NzcgNjYyLjE5NyAxNS41ODA5QzY2Mi4xOTcgMTEuNTc0MiA2NjUuNDI2IDguOTQ0NDYgNjcwLjI1NSA4Ljk0NDQ2WiIvPgo8cGF0aCBkPSJNNjc3Ljk5MiA5OC44Mjg5QzY3Ny45OTIgODIuNjkzOSA2OTYuMTUgNjIuMTA5OCA3MTAuOTU3IDQ4LjQ3NjRDNzEzLjUwNCA0Ni4yNTE4IDcxMi41NDcgNDUuNDIwOSA3MTEuMTE5IDQ2LjI1MThDNzEwLjQ3OCA0Ni41Mjg4IDcwOC40MDkgNDcuNTAyNiA3MDYuODE5IDQ3LjUwMjZDNzAxLjU2MSA0Ny41MDI2IDY5NS44MzQgNDQuNzI0MSA2OTIuMzI5IDQ0LjcyNDFDNjkwLjA5NyA0NC43MjQxIDY4OC45ODYgNDUuOTc0OSA2ODguOTg2IDQ3LjUwMjZDNjg4Ljk4NiA1MC4yODExIDY5Mi42NDUgNTEuMzk3OCA2OTIuNjQ1IDU0LjU5NjJDNjkyLjY0NSA1Ni44MjA4IDY5MC43MyA1OC4zNDg2IDY4OC42NjEgNTguMzQ4NkM2ODYuOTA4IDU4LjM0ODYgNjg1LjE1NiA1Ny4zNzQ3IDY4NS4xNTYgNTQuMTc2M0M2ODUuMTU2IDUyLjUwNTcgNjg1Ljc5NyA0OS41ODQyIDY4Ny44NjYgNDUuOTY1OUM2OTAuMjUxIDQxLjUxNjggNjkzLjEyNCAzOS4yOTIyIDY5OC4zODEgMzkuMjkyMkM3MDIuMzY1IDM5LjI5MjIgNzA5LjIxMyA0MS42NTk3IDcxMi43MTggNDEuNjU5N0M3MTQuNzg3IDQxLjY1OTcgNzE3LjE4MSA0MC4xMzIgNzE4LjYwOSAzOC44ODEyQzcxOS43MiAzNy45MDc0IDcyMS45NTEgMzkuMzAxMSA3MjAuMzYxIDQwLjY4NTlDNzAzLjgwMiA1Ni42Nzc5IDY4Ny4zOTYgNzkuOTA2NSA2ODcuMzk2IDk2LjQ2MTNDNjg3LjM5NiAxMDMuMjc4IDY5MC45MDEgMTA3LjU5MyA2OTguNzA3IDEwNy41OTNDNzE0Ljk1IDEwNy41OTMgNzMzLjQyNCA3NC42MjY0IDczMy40MjQgNTcuNjYwNkM3MzMuNDI0IDUxLjM5NzggNzI5LjI4NyA0Ni4zOTQ4IDcyOS4yODcgNDIuNDk5NUM3MjkuMjg3IDQwLjU1MTkgNzMwLjI0NCAzOC40NjEzIDczMy41ODcgMzguNDYxM0M3MzcuNzI0IDM4LjQ2MTMgNzQwLjExOCA0MS42NTk3IDc0MC4xMTggNDcuMjI1NkM3NDAuMTE4IDc0LjM0OTUgNzEzLjgzOSAxMTUuMzg0IDY5Mi42NjMgMTE1LjM4NEM2ODMuNTg0IDExNS4zODQgNjc4LjAxIDExMC41MTUgNjc4LjAxIDk4LjgyODlINjc3Ljk5MloiLz4KPHBhdGggZD0iTTczOC4zMzUgOTYuNDI2MUM3MzguMzM1IDc0LjEyOTkgNzYwLjIxOCAzOC40NjEzIDc4Mi40MTkgMzguNDYxM0M3ODkuOTMxIDM4LjQ2MTMgNzk1LjA0MSA0MS44MDg5IDc5NS4wNDEgNDguMDc0NEM3OTUuMDQxIDU5LjM2MTIgNzgwLjY2MSA3My4yOTc1IDc1Ni41MzkgNzkuODQ5NEM3NTMuMDI0IDgwLjU0NzUgNzQ5LjY3MSA4My43NTE5IDc0OS4wMjcgODYuNjc4OEM3NDguMjMgOTAuMTYwNiA3NDcuOTEzIDkzLjM2NDkgNzQ3LjkxMyA5Ni4xNTc2Qzc0Ny45MTMgMTA0LjY2MSA3NTIuNTQzIDEwOC40MiA3NTkuMDk1IDEwOC40MkM3NjkuNzk2IDEwOC40MiA3NzkuODYzIDk3LjgzMTQgNzg5LjEyNCA4MC42OTA4Qzc5MC4yMzkgNzguNjA1MiA3OTIuNjQgNzkuNTcxOSA3OTEuNTE2IDgxLjUyMzJDNzgyLjcyNyA5Ni44NDY4IDc3MS4zOTEgMTE1LjM4NCA3NTUuMjUzIDExNS4zODRDNzQ0LjcxNCAxMTUuMzg0IDczOC4zMTcgMTA4LjI3NyA3MzguMzE3IDk2LjQzNTFMNzM4LjMzNSA5Ni40MjYxWk03NTYuODY2IDc4LjE3NTZDNzc2Ljk5MSA3Mi4zMjE4IDc4Ni40MTUgNTkuOTI1MSA3ODYuNDE1IDQ4LjM1MThDNzg2LjQxNSA0NS4wMDQzIDc4NS4zIDQxLjM4ODIgNzgwLjgyNCA0MS4zODgyQzc2OS40NzkgNDEuMzg4MiA3NTguNDYgNTcuOTczOSA3NTIuNTUyIDc0LjQxNjNDNzUxLjU5MiA3Ny4zNDMyIDc1My41MTMgNzkuMDE3IDc1Ni44NjYgNzguMTc1NloiLz4KPC9nPgo8L3N2Zz4K" width="796" height="145" alt="Grainpositive">
     <p class="partner">Grainpositive × Partner</p>
-    <h1 class="hero">CLEAN INGREDIENTS<br>REAL FOOD, EAT REAL</h1>
-    <p class="lede">프리미엄 웰니스 클린 푸드 브랜드 그레인포지티브,<br>함께 공동구매를 만들어갈 파트너님께 드리는 제안이에요.</p>
-    <a class="jump" href="#terms">공구 조건 바로 보기 <span aria-hidden="true">↓</span></a>
-    <p class="readme">바로 조건을 보러 가도 좋지만,<br>공구에 필요한 내용을 쭉 정리해 놓았으니 꼭 한번 읽어주세요 :)</p>
+    <h1 class="hero2">재료 딱 6가지,<br>클린라벨 그래놀라 너티놀라와<br>공동구매 함께해요</h1>
+    <ul class="chips">
+      <li><small>수수료</small><b>20%</b></li>
+      <li><small>공구가</small><b>29,900원~</b></li>
+      <li><small>샘플</small><b>4통 무료</b></li>
+    </ul>
+    <div class="ctas"><a class="jump" href="#sample">샘플 먼저 받아보기 <span aria-hidden="true">↓</span></a><a class="jump ghost" href="#terms">조건 자세히 보기</a></div>
   </div>
 </header>
 
-<section class="vision" id="vision">
+<section class="band" id="terms">
   <div class="in">
-    <h2 class="sh"><b>01</b>VISION</h2>
-    <p class="st">웰니스를 선물하다</p>
+    <h2 class="sh">공구 조건</h2>
+    <div class="set">
+      <h3 class="pill">너티놀라 150g 세트</h3>
+      <p style="margin-top:clamp(14px,2vw,22px)">오리지널 · 시나몬 · 흑임자 · 말차 중 맛 자유 조합 (같은 맛으로만 구성해도 가능)</p>
+      <p class="p">정가 13,500원 (150g 1통 기준)</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <span class="k">PLAN A</span>
+        <h4>가격 혜택형</h4>
+        <p class="amt">29,900<small>원</small><span class="off">26% 할인</span></p>
+        <dl>
+          <div><dt>구성</dt><dd>150g × 3통 (정가 40,500원)</dd></div>
+          <div><dt>혜택</dt><dd>2만원대 공구가</dd></div>
+          <div><dt>배송</dt><dd>무료배송</dd></div>
+          <div><dt>추천</dt><dd>가격 메리트로 빠르게 반응을 모으고 싶을 때</dd></div>
+        </dl>
+      </div>
+      <div class="plan">
+        <span class="k">PLAN B</span>
+        <h4>사은품 혜택형</h4>
+        <p class="amt">38,900<small>원</small><span class="off">28% 할인</span></p>
+        <dl>
+          <div><dt>구성</dt><dd>150g × 4통 (정가 54,000원)</dd></div>
+          <div><dt>혜택</dt><dd>4통 28% 할인 + 콤포트·잼 1개 증정 (4종 중 선택)</dd></div>
+          <div><dt>배송</dt><dd>무료배송</dd></div>
+          <div><dt>추천</dt><dd>그래놀라 + 잼 페어링 콘텐츠를 보여주고 싶을 때</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="custom"><b>추천!</b> 원하시는 조합이 따로 있다면 편하게 말씀해 주세요. 잼 판매 구성 등 계정에 맞는 구성으로 협의 가능해요.</p>
+    <ul class="quick">
+      <li><b>수수료 20%</b><span>공구 판매가 기준 · 협의 가능</span></li>
+      <li><b>샘플 4통 무료</b><span>맛별 1통씩 먼저 보내드려요</span></li>
+      <li><b>출고·CS는 저희가</b><span>전용 링크 세팅부터 정산(종료 후 2주)까지</span></li>
+    </ul>
+    <a class="jump" href="#sample">샘플 먼저 받아보기 <span aria-hidden="true">↓</span></a>
+
+    </div>
+</section>
+
+
+<section class="sample" id="sample">
+  <div class="in">
+    <h2 class="sh">샘플 신청</h2>
+    <p class="st">맛보고 결정하세요</p>
     <div class="body">
-      <p>그레인포지티브는 그래놀라에서 출발했지만, 우리의 비전은 식·휴식·감각 전반을 큐레이션하는 프리미엄 웰니스 라이프 브랜드입니다.</p>
-      <p>깨끗한 재료로 만든 제품으로 시작해, 제품 – 콘텐츠 – 협업 – 제조를 잇는 웰니스 커머스 &amp; 미디어 생태계로 확장하고 있어요.</p>
-      <p>해외 웰니스 마켓에서나 보던 감도의 클린 푸드를, 한국에서 가장 먼저 일상으로 가져오는 브랜드. 그게 그레인포지티브가 그리는 다음 장면이에요.</p>
+      <p>4가지 맛을 1통씩 보내드려요. 아래 네 칸만 적어 주세요.</p>
     </div>
-    <div class="circles">
-      <div class="circle"><div class="dot">Experience<br>작은 경험</div><p>작은 웰니스 경험을 매일의 루틴으로</p></div>
-      <div class="circle"><div class="dot">Self care<br>셀프 케어</div><p>음식을 넘어 감각적 휴식과 자기 케어까지</p></div>
-      <div class="circle"><div class="dot">Sustainable<br>지속 가능한</div><p>누구나 지속 가능한 '가벼운 웰니스' 확산</p></div>
+    <form class="sform" id="sform" novalidate>
+      <div class="row2">
+        <label><span>인스타그램 계정 <em>*</em></span><input name="ig" id="f-ig" placeholder="@계정" autocomplete="off" required></label>
+        <label><span>받는 분 성함 <em>*</em></span><input name="name" autocomplete="name" required></label>
+      </div>
+      <div class="row2">
+        <label><span>연락처 <em>*</em></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required></label>
+        <label><span>받으실 주소 <em>*</em></span><input name="address" autocomplete="street-address" placeholder="도로명 주소와 상세 주소" required></label>
+      </div>
+      <details class="more"><summary>원하는 구성·시기도 남기기 (선택)</summary><div class="moreb">
+      <div><span style="display:block;font-size:clamp(14px,1.85vw,20px);font-weight:600;margin-bottom:8px">관심 있는 구성</span>
+        <div class="plans2">
+          <label><input type="radio" name="plan" value="PLAN A 가격 혜택형"> PLAN A 가격 혜택형</label>
+          <label><input type="radio" name="plan" value="PLAN B 사은품 혜택형"> PLAN B 사은품 혜택형</label>
+          <label><input type="radio" name="plan" value="맞춤 구성 협의"> 맞춤 구성 협의</label>
+          <label><input type="radio" name="plan" value="맛보고 정할게요" checked> 맛보고 정할게요</label>
+        </div></div>
+      <label><span>희망 공구 시기</span><input name="when" placeholder="예) 12월 중순, 1월 첫 주"></label>
+      <label><span>남기고 싶은 말</span><textarea name="msg" placeholder="원하시는 조합, 콘텐츠 계획, 궁금한 점 등 편하게 적어주세요"></textarea></label>
+      </div></details>
+      <div class="hp" aria-hidden="true"><label>website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="agree">
+        <label class="ck"><input type="checkbox" name="agree" value="yes" required> 개인정보 수집·이용에 동의합니다 (필수)</label>
+        <small>수집 항목: 인스타그램 계정, 성함, 연락처, 주소 · 이용 목적: 체험용 제품 발송 및 공동구매 협의 연락 · 보유 기간: 목적 달성 후 6개월 이내 파기(요청 시 즉시 파기) · 동의하지 않으실 수 있으며, 이 경우 샘플 발송이 어려워요.</small>
+      </div>
+      <button class="send" type="submit" id="sbtn">샘플 신청하기</button>
+      <p class="smsg" id="smsg" role="status" aria-live="polite"></p>
+    </form>
+    <div class="done" id="sdone" hidden>
+      <h3>신청이 접수됐어요</h3>
+      <p>확인 후 인스타그램 DM으로 발송 일정을 안내드릴게요. 맛있게 드시고 편하게 이야기 나눠요 :)</p>
     </div>
-    <p class="mission">가볍게 시작하고, 쉽게 지속하는 웰니스<br>누구나 쉽게 시작하고 지속할 수 있는 웰니스 루틴을 제안합니다.</p>
   </div>
 </section>
 
-<section class="band" id="why">
+
+<section class="about" id="about">
+  <div class="in">
+    <h2 class="sh">더 알아보기</h2>
+    <p class="st small">궁금한 것만 눌러서 보세요</p>
+    <details class="fold"><summary>왜 너티놀라인가요? <span>5가지 포인트</span></summary><section class="band" id="why">
   <div class="in">
     <h2 class="sh"><b>02</b>WHY NUTTYNOLA?</h2>
     <p class="st">너티놀라의 5가지 소구 포인트</p>
@@ -284,7 +424,8 @@ section,.contact{scroll-margin-top:clamp(48px,6vw,64px)}
   </div>
 </section>
 
-<section class="content" id="content">
+</details>
+    <details class="fold"><summary>콘텐츠는 어떻게 만드나요? <span>함께 만들어요</span></summary><section class="content" id="content">
   <div class="in">
     <h2 class="sh"><b>03</b>CONTENT</h2>
     <p class="st">콘텐츠, 함께 만들어요</p>
@@ -306,42 +447,8 @@ section,.contact{scroll-margin-top:clamp(48px,6vw,64px)}
   </div>
 </section>
 
-<section class="band" id="terms">
-  <div class="in">
-    <h2 class="sh"><b>04</b>TERMS</h2>
-    <p class="st">공구 조건</p>
-    <div class="set">
-      <h3 class="pill">너티놀라 150g 세트</h3>
-      <p style="margin-top:clamp(14px,2vw,22px)">오리지널 · 시나몬 · 흑임자 · 말차 중 맛 자유 조합 (같은 맛으로만 구성해도 가능)</p>
-      <p class="p">정가 13,500원 (150g 1통 기준)</p>
-    </div>
-    <div class="plans">
-      <div class="plan">
-        <span class="k">PLAN A</span>
-        <h4>가격 혜택형</h4>
-        <p class="amt">29,900<small>원</small><span class="off">26% 할인</span></p>
-        <dl>
-          <div><dt>구성</dt><dd>150g × 3통 (정가 40,500원)</dd></div>
-          <div><dt>혜택</dt><dd>2만원대 공구가</dd></div>
-          <div><dt>배송</dt><dd>무료배송</dd></div>
-          <div><dt>추천</dt><dd>가격 메리트로 빠르게 반응을 모으고 싶을 때</dd></div>
-        </dl>
-      </div>
-      <div class="plan">
-        <span class="k">PLAN B</span>
-        <h4>사은품 혜택형</h4>
-        <p class="amt">38,900<small>원</small><span class="off">28% 할인</span></p>
-        <dl>
-          <div><dt>구성</dt><dd>150g × 4통 (정가 54,000원)</dd></div>
-          <div><dt>혜택</dt><dd>4통 28% 할인 + 콤포트·잼 1개 증정 (4종 중 선택)</dd></div>
-          <div><dt>배송</dt><dd>무료배송</dd></div>
-          <div><dt>추천</dt><dd>그래놀라 + 잼 페어링 콘텐츠를 보여주고 싶을 때</dd></div>
-        </dl>
-      </div>
-    </div>
-    <p class="custom"><b>추천!</b> 원하시는 조합이 따로 있다면 편하게 말씀해 주세요. 잼 판매 구성 등 계정에 맞는 구성으로 협의 가능해요.</p>
-
-    <div class="lists">
+</details>
+    <details class="fold"><summary>진행 과정과 지켜주실 점 <span>5단계</span></summary><section class="band"><div class="in"><div class="lists">
       <div>
         <h3>공구 제안 내용</h3>
         <ul class="give">
@@ -369,12 +476,32 @@ section,.contact{scroll-margin-top:clamp(48px,6vw,64px)}
         <li>효능을 단정하는 표현이나 타 브랜드와 비교하는 표현은 피해 주세요. 올리기 전에 저희가 같이 확인해 드려요.</li>
       </ul>
     </div>
+  </div></section></details>
+    <details class="fold"><summary>그레인포지티브는 어떤 브랜드인가요? <span>VISION</span></summary><section class="vision" id="vision">
+  <div class="in">
+    <h2 class="sh"><b>01</b>VISION</h2>
+    <p class="st">웰니스를 선물하다</p>
+    <div class="body">
+      <p>그레인포지티브는 그래놀라에서 출발했지만, 우리의 비전은 식·휴식·감각 전반을 큐레이션하는 프리미엄 웰니스 라이프 브랜드입니다.</p>
+      <p>깨끗한 재료로 만든 제품으로 시작해, 제품 – 콘텐츠 – 협업 – 제조를 잇는 웰니스 커머스 &amp; 미디어 생태계로 확장하고 있어요.</p>
+      <p>해외 웰니스 마켓에서나 보던 감도의 클린 푸드를, 한국에서 가장 먼저 일상으로 가져오는 브랜드. 그게 그레인포지티브가 그리는 다음 장면이에요.</p>
+    </div>
+    <div class="circles">
+      <div class="circle"><div class="dot">Experience<br>작은 경험</div><p>작은 웰니스 경험을 매일의 루틴으로</p></div>
+      <div class="circle"><div class="dot">Self care<br>셀프 케어</div><p>음식을 넘어 감각적 휴식과 자기 케어까지</p></div>
+      <div class="circle"><div class="dot">Sustainable<br>지속 가능한</div><p>누구나 지속 가능한 '가벼운 웰니스' 확산</p></div>
+    </div>
+    <p class="mission">가볍게 시작하고, 쉽게 지속하는 웰니스<br>누구나 쉽게 시작하고 지속할 수 있는 웰니스 루틴을 제안합니다.</p>
+  </div>
+</section>
+
+</details>
   </div>
 </section>
 
 <footer class="contact" id="contact">
   <div class="in">
-    <img class="logo" src="logo.svg" width="796" height="145" alt="Grainpositive">
+    <img class="logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzk2IiBoZWlnaHQ9IjE0NSIgdmlld0JveD0iMCAwIDc5NiAxNDUiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGZpbGw9IiNEOUYxNDUiPgo8cGF0aCBkPSJNMCA1OS40NjI4QzAgMjUuOTAzMiAyMC4zMTI3IDAgNTUuMDc2NyAwQzY2LjAyNTQgMCA3MS41ODk4IDEuMzU5NTYgNzYuMDI4NyAxLjUyOTVDODEuNzgyMiAxLjc1MzEyIDgxLjAzNDkgMC41NjM1MDEgODMuMDE1NyAwLjU1NDU1N0M4My44MDgxIDAuNTU0NTU3IDg0LjIzMTMgMC44MzE4MzUgODQuMjg1MyAyLjIyNzE3Qzg0LjU0NjQgOS4yNTc1MiA4NS4wNDE2IDE2LjI3ODkgODUuNjI2OSAyMy4yODI0Qzg1LjkyNCAyNi44MTU1IDg2LjQ1NTIgMzAuNDAyMiA4Ni41NjMzIDMzLjk0NDJDODYuNTk5MyAzNS4xNTE3IDg2LjI5MzIgMzguOTI2MyA4NC40MjAzIDM2Ljg0MjNDODMuMzkzOSAzNS42OTc0IDgzLjA5NjggMzMuNjY3IDgyLjgyNjcgMzIuMjA5QzgxLjEyNDkgMjMuMDU4OCA3OS4wODEgMTIuMDg0IDcwLjY4MDQgNi41Mjk0NkM2NS41NjYyIDMuMTU3NCA1OS4xNTU1IDIuNDc3NjIgNTMuMTY3OSAyLjUwNDQ1QzI0LjI4MzUgMi42NjU0NSAxMC40NzE1IDI4LjgxOTEgMTAuNDcxNSA1My44OTA0QzEwLjQ3MTUgODEuNjAwNCAyMS44OTc0IDExMy42MyA1OS4zNjI2IDExMy42M0M3Mi44NTA0IDExMy42MyA4MC44MTg4IDEwNC44MzggODAuOTQ0OCA5OS4wMDYzQzgwLjk0NDggOTkuMDA2MyA4MC45NDQ4IDcwLjc1MDcgODAuOTQ0OCA3MC43NDE4QzgwLjk0NDggNTguNjY2NyA2NS4xODgxIDU4LjIzNzQgNTYuNDE4MyA1OC4yMzc0QzU1LjM1NTggNTguMjM3NCA1MC4zMTM3IDU4Ljc4MyA1MC4zMTM3IDU3LjIzNTZDNTAuMzEzNyA1Ni40MDM4IDUxLjEwNiA1Ni4xMTc2IDUzLjQ5MiA1Ni4xMTc2QzcwLjMyMDMgNTYuMTE3NiA4Ny4xMzk1IDU2LjExNzYgMTAzLjk2OCA1Ni4xMTc2QzEwNS4zOTkgNTYuMTE3NiAxMDUuODc3IDU2LjM5NDkgMTA1Ljg3NyA1Ny4yMzU2QzEwNS44NzcgNTcuOTMzMyAxMDUuMzk5IDU4LjIxMDYgMTA0LjEzIDU4LjIxMDZDOTkuMDk2NyA1OC4yMTA2IDkzLjIzNTEgNTguNzY1MSA5MS4xNTUyIDY0LjA5NkM4OS40NDQ1IDY4LjQ2OTkgODkuODk0NyA3NC4xMzE3IDg5Ljg0OTcgNzguNzQ3MUM4OS43Nzc3IDg1LjUzNTkgODkuNTc5NiA5Mi45NTk4IDkxLjA1NjIgOTkuNjMyNEM5MS40MzQ0IDEwMS4zNSA5Mi4yMjY3IDEwMy4xMzkgOTEuODAzNSAxMDQuOTE5QzkxLjM0NDMgMTA2Ljc1MiA4OS4zMTg1IDEwOC4xMTIgODcuODA1OCAxMDkuMDc4Qzc5LjMzMzIgMTE0LjQ2MiA2OC40NjU1IDExNS43NDEgNTguNjE1MiAxMTUuODY3QzU4LjM0NTEgMTE1Ljg2NyA1OC4wNjYgMTE1Ljg2NyA1Ny43OTU5IDExNS44NjdDMTguOTA4MSAxMTUuODY3IDAuMDE4MDA3OCA5MC4yNDA3IDAuMDE4MDA3OCA1OS40NzE3TDAgNTkuNDYyOFoiLz4KPHBhdGggZD0iTTEwNi45NzUgMTE0LjMyOEMxMDUuNTQ0IDExNC4zMjggMTA1LjA2NiAxMTQuMDUxIDEwNS4wNjYgMTEzLjIxQzEwNS4wNjYgMTEyLjM2OSAxMDUuNTQ0IDExMi4wOTIgMTA2LjgxMyAxMTIuMDkyQzExNi4zMzkgMTEyLjA5MiAxMjEuMjU1IDExMC4yODUgMTIxLjQxNyA5OS41NjA4VjU1LjI3NjhDMTIxLjQxNyA0NS45NDc3IDExOC43MTYgNDUuODA0NiAxMTYuMzM5IDQ1LjgwNDZDMTEyLjIxNiA0NS44MDQ2IDEwNy4xMzcgNDYuNjM2NCAxMDUuNTQ0IDQ2LjkyMjZDMTA0LjI3NCA0Ny4wNjU3IDEwMy43OTcgNDYuNzc5NSAxMDMuNzk3IDQ1Ljk0NzdDMTAzLjc5NyA0NS4zOTMxIDEwNC40MzYgNDUuMTE1OSAxMDUuNzA2IDQ0LjgyOTZDMTEzLjMyMyA0My40MzQzIDEyNi4xODEgMzguMDA1IDEyOC44ODIgMzguMDA1QzEzMC42MjggMzguMDA1IDEzMS4xMDYgMzkuNDAwMyAxMzEuMTA2IDQwLjM3NTNDMTMxLjEwNiA0Mi4wNDc5IDEzMC42MjggNDQuODI5NiAxMzAuMzEzIDQ4LjMwOUMxMzAuMTUxIDUxLjUxMTEgMTMxLjI2OCA1MS43ODg0IDEzMi44NTIgNDguODYzNkMxMzcuNzY5IDQxLjIwNzEgMTQyLjg1NiAzOC4wMDUgMTQ5LjIwMyAzOC4wMDVDMTU0LjQ0NCAzOC4wMDUgMTU3LjEzNiA0MC4yMzIyIDE1Ny4xMzYgNDMuNTc3NEMxNTcuMTM2IDQ3Ljg5NzYgMTU0LjEyIDQ5Ljg0NzUgMTUxLjQxOCA0OS44NDc1QzE0NS44NjMgNDkuODQ3NSAxNDcuMTMzIDQ1LjM5MzEgMTQxLjg5MiA0NS4zOTMxQzEzNi42NTIgNDUuMzkzMSAxMzAuMTUxIDUzLjA0OTYgMTMwLjE1MSA2Mi4xMDE0Vjk5LjU2MDhDMTMwLjE1MSAxMTAuMjg1IDEzOS44MyAxMTIuMDkyIDE1Mi4wNTggMTEyLjA5MkMxNTMuOTY2IDExMi4wOTIgMTU0LjU5NyAxMTIuMzY5IDE1NC41OTcgMTEzLjIxQzE1NC41OTcgMTE0LjA1MSAxNTMuOTU3IDExNC4zMjggMTUxLjc0MyAxMTQuMzI4QzE0NS41NDggMTE0LjMyOCAxMzQuNzYxIDExMy42MyAxMjYuOTgyIDExMy42M0gxMjMuNDg4QzExOC4yNDggMTEzLjYzIDExMi41NCAxMTQuMzI4IDEwNi45ODQgMTE0LjMyOEgxMDYuOTc1WiIvPgo8cGF0aCBkPSJNMTYyLjA3OSA5OS45NzQzQzE2Mi4wNzkgODUuOTE4NCAxNzguNjkxIDc3LjA2MjMgMTk0LjgyNyA2OS44OTQ1QzE5OC4xNDcgNjguNDg2MiAyMDAuODQgNjQuODMgMjAwLjg0IDYxLjU5ODFWNjAuMDU0NEMyMDAuODQgNDUuMDE0NSAxOTQuMzUxIDQwLjA5NDUgMTg2LjI4MyA0MC4wOTQ1QzE3OS4xNjYgNDAuMDk0NSAxNzUuMzcgNDMuNjA2MiAxNzUuMzcgNDkuMDg1OUMxNzUuMzcgNTMuNzI2MSAxNzcuNzM5IDU2LjEwOTQgMTc3LjczOSA2MC4xODk4QzE3Ny43MzkgNjMuNDIxNyAxNzUuNjg0IDY1LjUzNDIgMTcyLjIwMiA2NS41MzQyQzE2Ny45MyA2NS41MzQyIDE2NS4yMzggNjEuMTczOCAxNjUuMjM4IDU2LjY3ODFDMTY1LjIzOCA0NS41NzQyIDE3NS42NzUgMzcuNTY2OCAxODguOTY2IDM3LjU2NjhDMjAwLjgzMSAzNy41NjY4IDIxMC4zMjYgNDMuNjE1MiAyMTAuMzI2IDU4Ljc5MDZDMjEwLjMyNiA3My4xMjYzIDIwOS41MzYgODcuNjA2NSAyMDkuNTM2IDEwMS45NDJDMjA5LjUzNiAxMDguNTUgMjExLjc1MyAxMTAuMjM5IDIxNC41OTggMTEwLjIzOUMyMTcuMTI4IDExMC4yMzkgMjIxLjQgMTA3LjQzMSAyMjUuMDM1IDk2LjE4MjdDMjI1LjE5NyA5NS4xOTg3IDIyNS41MTEgOTQuOTE4OSAyMjYuMTM5IDk0LjkxODlDMjI2Ljc2NyA5NC45MTg5IDIyNy4wOSA5NS4zNDMyIDIyNi43NzYgOTYuNDYyNkMyMjIuODE4IDEwOS44MTQgMjE5LjE4NCAxMTYuMjc4IDIxMC42NCAxMTYuMjc4QzIwMy44MzcgMTE2LjI3OCAxOTcuNTEgMTExLjc4MiAyMDAuMzU1IDEwMS4zODNDMjAwLjk5MiA5OS4xMzQ3IDE5OC43NzYgOTkuMTM0NyAxOTcuNTEgMTAxLjEwM0MxOTAuNTQ2IDExMi43NjYgMTg3LjA3MyAxMTYuMjc4IDE3OC4yMDYgMTE2LjI3OEMxNjcuOTIxIDExNi4yNzggMTYyLjA3IDEwOC45NjYgMTYyLjA3IDk5Ljk3NDNIMTYyLjA3OVpNMTgyLjE2NCAxMDguOTY2QzE5Mi4yODcgMTA4Ljk2NiAyMDAuODMxIDk4LjE0MTcgMjAwLjgzMSA4Mi42ODY1Vjc1LjIzODhDMjAwLjgzMSA3MS44NjI1IDE5OC4xMzggNzAuNDYzMiAxOTQuODE4IDcxLjg2MjVDMTgwLjU3NSA3OC4xOTA4IDE3MS4yNDIgODUuOTE4NCAxNzEuMjQyIDk2Ljc0MjRDMTcxLjI0MiAxMDMuMjA2IDE3NC40MSAxMDguOTY2IDE4Mi4xNTUgMTA4Ljk2NkgxODIuMTY0WiIvPgo8cGF0aCBkPSJNMjYzLjg1MyAxMTIuMjU5QzI2NS4xMzMgMTEyLjI1OSAyNjUuNjE0IDExMi41MzYgMjY1LjYxNCAxMTMuMzc0QzI2NS42MTQgMTE0LjIxMyAyNjUuMTMzIDExNC40ODkgMjYzLjY4OSAxMTQuNDg5QzI1OS41MzEgMTE0LjQ4OSAyNTIuMzIyIDExMy43OTMgMjQ2Ljg4MyAxMTMuNzkzSDI0Mi41NjFDMjM2Ljc5NiAxMTMuNzkzIDIzMC41NTggMTE0LjQ4OSAyMjQuNDc1IDExNC40ODlDMjIyLjg3NyAxMTQuNDg5IDIyMi4zOTYgMTE0LjIxMyAyMjIuMzk2IDExMy4zNzRDMjIyLjM5NiAxMTIuNTM2IDIyMi44NzcgMTEyLjI1OSAyMjQuMzIgMTEyLjI1OUMyMzQuNzI2IDExMi4yNTkgMjQwLjE2NCAxMTAuNDU4IDI0MC4zMjggOTkuNzYzVjU1LjQ2ODdDMjQwLjMyOCA0Ni4xNjU2IDIzNy42MDQgNDYuMDIyOSAyMzUuMjA3IDQ2LjAyMjlDMjMxLjA0OCA0Ni4wMjI5IDIyNS45MjcgNDYuODUyNCAyMjQuMzIgNDcuMTM3OEMyMjMuMDQgNDcuMjgwNiAyMjIuNTU5IDQ3LjEzNzggMjIyLjU1OSA0Ni4xNjU2QzIyMi41NTkgNDUuNjEyNiAyMjMuMjA0IDQ1LjMzNjEgMjI0LjQ4NCA0NS4wNTA3QzIzMi4xNjUgNDMuNjU5MiAyNDUuMTMxIDM4LjI0NTEgMjQ3Ljg1NSAzOC4yNDUxSDI0OC4wMThDMjQ5LjI5OCAzOC4yNDUxIDI1MC4yNjEgMzkuMDc0NiAyNTAuMjYxIDQwLjg4NTNDMjUwLjI2MSA1Mi4xMzI4IDI0OS4xNDQgNjQuNjI5IDI0OS4xNDQgNzYuNzE1Vjk5Ljc2M0MyNDkuMTQ0IDExMC40NTggMjU1LjcwOCAxMTIuMjU5IDI2My44NzEgMTEyLjI1OUgyNjMuODUzWk0yNDIuNTYxIDguOTQ0NDZDMjQ3LjA0NiA4Ljk0NDQ2IDI1MC4yNDIgMTEuNDQxOSAyNTAuMjQyIDE1LjMzMDhDMjUwLjI0MiAxOC45NDMyIDI0Ny4wMzcgMjEuNDQwNyAyNDIuNTYxIDIxLjQ0MDdDMjM4LjA4NSAyMS40NDA3IDIzNS4zNjEgMTguOTQzMiAyMzUuMzYxIDE1LjMzMDhDMjM1LjM2MSAxMS40NDE5IDIzOC4yMzkgOC45NDQ0NiAyNDIuNTYxIDguOTQ0NDZaIi8+CjxwYXRoIGQ9Ik0yNjQuOTk0IDExNC40ODlDMjYzLjM5NSAxMTQuNDg5IDI2Mi45MTQgMTE0LjIxIDI2Mi45MTQgMTEzLjM2MkMyNjIuOTE0IDExMi41MTUgMjYzLjM5NSAxMTIuMjM1IDI2NC44NCAxMTIuMjM1QzI3NS4yNTEgMTEyLjIzNSAyODAuNjkzIDExMC40MTUgMjgwLjg1NyA5OS42MDU5VjU0Ljk3NDFDMjgwLjg1NyA0NS41NzE4IDI3OC4xMzEgNDUuNDI3NiAyNzUuNzMzIDQ1LjQyNzZDMjcxLjU3MiA0NS40Mjc2IDI2Ni40NDggNDYuMjY2IDI2NC44NCA0Ni41NTQ0QzI2My41NTkgNDYuNjk4NyAyNjMuMDc3IDQ2LjQxMDIgMjYzLjA3NyA0NS41NzE4QzI2My4wNzcgNDUuMDEyOSAyNjMuNzIyIDQ0LjczMzUgMjY1LjAwMyA0NC40NDVDMjcyLjY4OSA0My4wMzg3IDI4NS42NjMgMzcuNTY2OCAyODguMzg4IDM3LjU2NjhIMjg4LjU1MkMyOTAuMzE0IDM3LjU2NjggMjkwLjc5NiAzOC45NzMxIDI5MC43OTYgMzkuOTU1N0MyOTAuNzk2IDQxLjQ5NzIgMjkwLjMxNCA0NC4xNjU1IDI5MC4xNTEgNDYuODMzOUMyODkuODMzIDUwLjA2MTEgMjkxLjQzMiA1MC42MiAyOTMuODMgNDguMDk1OUMzMDAuNTUzIDQxLjIxNzcgMzA3LjQ0IDM3LjU2NjggMzE0LjQ5IDM3LjU2NjhDMzI1Ljg2NSAzNy41NjY4IDMzMC41MDcgNDUuMTQ4MSAzMzAuNTA3IDU2LjUxNTdWOTkuNTk2OUMzMzAuNTA3IDExMC40MDYgMzM3LjU1NyAxMTIuMjI2IDM0Ni41MjQgMTEyLjIyNkMzNDcuODA1IDExMi4yMjYgMzQ4LjQ1IDExMi41MDYgMzQ4LjQ1IDExMy4zNTNDMzQ4LjQ1IDExNC4yMDEgMzQ3LjgwNSAxMTQuNDggMzQ2LjM3IDExNC40OEMzNDEuNzI3IDExNC40OCAzMzMuODc4IDExMy43NzcgMzI4LjEwOSAxMTMuNzc3SDMyNC4xMDJDMzE4LjgxNSAxMTMuNzc3IDMxNC4xNzIgMTE0LjA1NiAzMDkuMjEyIDExNC4yMDFIMzAzLjc3QzI5OC4xNjQgMTE0LjA1NiAyOTIuNTU4IDExMy43NzcgMjg3LjI3MSAxMTMuNzc3SDI4My4xMUMyNzcuMzQxIDExMy43NzcgMjcxLjA5OSAxMTQuNDggMjY1LjAxMiAxMTQuNDhMMjY0Ljk5NCAxMTQuNDg5Wk0zMDYuNDc3IDExMi4zOEMzMTkuNDUxIDExMS45NTYgMzIxLjY5NSAxMDcuMzMxIDMyMS42OTUgOTcuMjI2VjU2LjY2ODlDMzIxLjY5NSA0OC4xMDUgMzE3Ljg1MiA0NC4zMTg4IDMxMC4wMDIgNDQuMzE4OEMzMDAuNzE3IDQ0LjMxODggMjg5LjY2IDQ5Ljc5MDcgMjg5LjY2IDU5LjE5M1Y5Ny4yMjZDMjg5LjY2IDEwNi45MDggMjkxLjc0MSAxMTEuOTY1IDMwNi40NzcgMTEyLjM4WiIvPgo8cGF0aCBkPSJNMzMwLjIxNyAxNDQuODkxQzMyOS4xMTUgMTQ0Ljg5MSAzMjguNjQxIDE0NC42MTUgMzI4LjY0MSAxNDMuNzc1QzMyOC42NDEgMTQyLjkzNiAzMjkuMTE1IDE0Mi42NTkgMzMwLjIxNyAxNDIuNjU5QzMzOC43NDEgMTQyLjY1OSAzNDQuNDI3IDE0MC45ODkgMzQ4LjA1NCAxMzAuODQ2TDM3My43OCA1OS44MTI0QzM3NC4yNTQgNTguNDE5NSAzNzMuNjE5IDU4LjAwODcgMzcyLjM1NiA1OS4xMTU5QzM2OC4yNTUgNjMuNTYyOCAzNjEuOTQyIDY4LjQyOTMgMzUyLjQ2OCA3NC42ODg4QzM0OS40NjkgNzYuNzY5MyAzNDguNTE5IDczLjcxNTUgMzUwLjI1NyA3Mi40NjUzQzM2NC40NjcgNjMuNzA1NiAzNzAuMzA2IDU3LjMxMjIgMzc2Ljc4IDUxLjQ3MjRDMzc4LjY3OCA0NC44MDIyIDM4MC43MjggMzguMTIzIDM4Mi43NzkgMzAuNjIyM0MzODQuMzU1IDI1LjA1OTMgMzg2LjQwNiAyMy4yNTU2IDM4OS4wOTIgMjMuMjU1NkMzOTMuMzU0IDIzLjI1NTYgMzkzLjM1NCAyNy4yODI4IDM5Mi43MTggMzAuMzQ1NUMzOTEuNDU2IDM2LjMyODIgMzg1LjkzMSA0Ni42MDU5IDM4My43MTkgNTIuNTg4NkwzNzguMzU2IDY3LjU5ODhDMzc3Ljg4MSA2OC45OTE4IDM3OC4wNDIgNjkuODIyMyAzNzguODMgNjkuODIyM0MzNzkuNDY2IDY5LjgyMjMgMzgwLjA5MyA2OS41NDU0IDM4MS4wNDIgNjcuODc1N0MzODkuNDA1IDU0LjI0OTQgNDAxLjcxOCAzOC42ODU2IDQxMi4yOTMgMzguNjg1NkM0MTkuNTU1IDM4LjY4NTYgNDIzLjE4MSA0NS4yMjE4IDQyMy4xODEgNTUuMjMxN0M0MjMuMTgxIDc5LjE0NDUgNDAwLjc2OCAxMTQuNzI4IDM4MC40MDYgMTE0LjcyOEMzNzQuNDA3IDExNC43MjggMzY5LjE5NSAxMTEuMzg4IDM2Ny40NTggMTA4LjMzNUMzNjYuODIyIDEwNy4yMTggMzY1Ljg4MiAxMDcuMjE4IDM2NS4yNDYgMTA4Ljg4OEwzNTcuMzU3IDEzMC44NTRDMzUzLjczMSAxNDEuMDA3IDM2Mi41NjkgMTQyLjY2OCAzNzUuMDMzIDE0Mi42NjhDMzc2LjkzMiAxNDIuNjY4IDM3Ny43MiAxNDIuOTQ1IDM3Ny43MiAxNDMuNzg0QzM3Ny43MiAxNDQuNjI0IDM3Ni45MzIgMTQ0LjkgMzc0Ljg4MSAxNDQuOUMzNjguNDA3IDE0NC45IDM1Ny4zNTcgMTQ0LjIwNCAzNDkuMzA3IDE0NC4yMDRIMzQ1LjIwNkMzNDAuNDY5IDE0NC4yMDQgMzM1LjI1OCAxNDQuOSAzMzAuMjA4IDE0NC45TDMzMC4yMTcgMTQ0Ljg5MVpNMzgxLjIwMyAxMTEuNjY1QzM5Ni4wNCAxMTEuNjY1IDQxMy43MTcgNzguNzE1OSA0MTMuNzE3IDU3LjMxMjJDNDEzLjcxNyA1MC4yMjIzIDQxMi40NTQgNDYuMDUyMyA0MDcuNzE3IDQ2LjA1MjNDMzk3LjE0MiA0Ni4wNTIzIDM3OC42NjkgNjkuMjY4NiAzNzEuNTY4IDkwLjgxNTJMMzcwLjQ2NyA5NC4wMTE5QzM2OC4yNTUgMTAwLjk1OSAzNzIuODMxIDExMS42NjUgMzgxLjIwMyAxMTEuNjY1WiIvPgo8cGF0aCBkPSJNNDI0Ljk4MyA5NC4yMzY3QzQyNC45ODMgNjcuODA5NyA0NDcuOTY2IDM4LjQ2MTMgNDY5LjE4MyAzOC40NjEzQzQ4MC45ODYgMzguNDYxMyA0ODguMDExIDQ3LjIyNTYgNDg4LjAxMSA2MC4xNjIyQzQ4OC4wMTEgODYuNDQ2MiA0NjQuODc0IDExNS4zODQgNDQzLjQ5NCAxMTUuMzg0QzQzMS42OTEgMTE1LjM4NCA0MjQuOTgzIDEwNy4xODIgNDI0Ljk4MyA5NC4yNDU3Vjk0LjIzNjdaTTQ0Ni4zNjQgMTExLjYyMkM0NjAuODgzIDExMS42MjIgNDc3Ljk1NCA4Mi45NzA5IDQ3Ny45NTQgNTkuNDY1M0M0NzcuOTU0IDQ5Ljg3MDEgNDc0Ljc1OSA0Mi4yMTM2IDQ2Ni4zMDQgNDIuMjEzNkM0NTEuNzg2IDQyLjIxMzYgNDM0Ljg2OCA3MS40MTkxIDQzNC44NjggOTQuNzkwN0M0MzQuODY4IDEwNC4zODYgNDM3LjkgMTExLjYyMiA0NDYuMzU0IDExMS42MjJINDQ2LjM2NFoiLz4KPHBhdGggZD0iTTQ4NC40MDggOTkuNjk2QzQ4NC40MDggOTYuNzc5NiA0ODYuMTQ2IDk0LjAwNiA0ODkuNjIxIDk0LjAwNkM0OTIuNDYgOTQuMDA2IDQ5My44ODQgOTYuMDg0IDQ5NC4xOTcgOTkuMTQzQzQ5NC42NzIgMTA3LjE5NiA1MDEuMTQ3IDExMi4zMzQgNTA4LjcyNSAxMTIuMzM0QzUxNy40MTIgMTEyLjMzNCA1MjAuMDkgMTA2LjM2NyA1MjAuMDkgOTguNTkwMUM1MjAuMDkgOTMuNzI5NSA1MTguMTkxIDg5Ljg0MSA1MTQuODc4IDg0Ljk4MDRMNTEwLjE0IDc3Ljg5OTFDNTA0LjMgNjkuNDI2NSA1MDEuNDUyIDY0LjI4OTQgNTAxLjQ1MiA1OC4xODAyQzUwMS40NTIgNDYuNjU3NCA1MTIuMTkxIDM4LjQ2MTMgNTI0Ljk4IDM4LjQ2MTNDNTM1Ljg3MSAzOC40NjEzIDU0Mi4wMzMgNDUuNjc2NCA1NDIuMDMzIDUxLjA5ODlDNTQyLjAzMyA1NS4yNjM4IDUzOS42NjkgNTYuNjU1MSA1MzYuOTgyIDU2LjY1NTFDNTM0LjQ1NiA1Ni42NTUxIDUzMi40MDUgNTQuOTg3NCA1MzIuMjQ0IDUyLjA3MUM1MzEuOTMgNDUuOTYxOCA1MjcuOTgxIDQxLjY1NDEgNTIxLjUwNSA0MS42NTQxQzUxNC4wOCA0MS42NTQxIDUwOS42NjUgNDYuMDk1NiA1MDkuNjY1IDUzLjg3MjVDNTA5LjY2NSA1OC40NTY3IDUxMS41NjQgNjIuNjIxNiA1MTUuMzUyIDY4LjAzNTJMNTIwLjA5IDc1LjExNjVDNTI2LjI1MiA4My45OTk0IDUyOC4zMDMgODguODYgNTI4LjMwMyA5NC42OTI3QzUyOC4zMDMgMTA2LjkxMSA1MTguNTE0IDExNS4zODQgNTA1LjQxMSAxMTUuMzg0QzQ5Mi4zMDggMTE1LjM4NCA0ODQuNDA4IDEwNy43NDkgNDg0LjQwOCA5OS42OTZaIi8+CjxwYXRoIGQ9Ik01NjMuODkzIDQ3LjExOTdDNTYwLjI1NyA0Ny4xMTk3IDU1My40NTEgNTIuNjU0NSA1NDIuNjg3IDcyLjE1NTNDNTQxLjczNSA3My44MTY2IDU0MS4xMDcgNzQuMzY3NCA1NDAuMTU1IDc0LjM2NzRDNTM5LjIwMyA3NC4zNjc0IDUzOS4wNTEgNzMuOTQ5OSA1MzkuODQxIDcyLjI5NzRDNTQ4LjU0OSA1Ni4yNTI2IDU1OS43ODEgMzguODIxOSA1NjkuNDQxIDM4Ljk2NEM1NzUuNzcxIDM5LjEwNjIgNTc2Ljg4NCA0Mi4wMDI0IDU3Ni43MjIgNDUuNDY3MkM1NzYuNzIyIDQ4LjM3MjQgNTc1LjYxOCA1MS42OTUgNTczLjU1MyA1Ni44MTIzTDU1Ny43MjUgOTYuMjMxM0M1NTUuMTkzIDEwMi40NTkgNTU1LjAzMiAxMDYuMTkgNTU4LjUxNSAxMDYuMTlDNTYyLjMxMyAxMDYuMzMzIDU2Ny44NTIgMTAwLjc5OCA1NzguNDU1IDgxLjE1NDlDNTc5LjU2IDc5LjQ5MzYgNTgwLjAzNSA3OC45NDI4IDU4MC45ODcgNzkuMDc2QzU4MS45MzkgNzkuMDc2IDU4Mi4yNTMgNzkuNDkzNiA1ODEuMzAxIDgxLjE1NDlDNTcyLjc1NCA5Ny4xOTk3IDU2Mi42MjcgMTE0LjYzIDU1Mi45NzYgMTE0LjQ4OEM1NDYuNzk5IDExNC4zNDYgNTQ1LjUzMyAxMTEuNDUgNTQ1LjY5NCAxMDcuODUyQzU0NS42OTQgMTA1LjA4OSA1NDYuNzk5IDEwMS42MjQgNTQ4Ljg2NCA5Ni42NDg5TDU2NC42OTIgNTcuMjI5OUM1NjcuMjI0IDUwLjg2ODggNTY3LjM4NSA0Ny4yNzA3IDU2My45MDIgNDcuMTI4Nkw1NjMuODkzIDQ3LjExOTdaTTU4MC4zNTkgOC45NDQ0NkM1ODQuOTQ2IDguOTQ0NDYgNTg3Ljk1NCAxMS40MzIgNTg3Ljk1NCAxNS41ODA5QzU4Ny45NTQgMTkuNzI5OCA1ODQuOTQ2IDIyLjIxNzQgNTgwLjM1OSAyMi4yMTc0QzU3NS43NzEgMjIuMjE3NCA1NzIuNDQ5IDE5LjU4NzcgNTcyLjQ0OSAxNS41ODA5QzU3Mi40NDkgMTEuNTc0MiA1NzUuNjE4IDguOTQ0NDYgNTgwLjM1OSA4Ljk0NDQ2WiIvPgo8cGF0aCBkPSJNNTk1LjExNSAxMDQuMDg4QzU5NS4xMTUgMTA2LjQ1IDU5Ni4zODggMTA4LjEwOCA1OTkuODg5IDEwOC4xMDhDNjA2Ljg5MSAxMDguMTA4IDYxNS42MzUgOTguMzkzMyA2MjQuNzA0IDgxLjE5MjNDNjI1LjE4MyA4MC4zNjM0IDYyNS44MTQgODAuMDc4MiA2MjYuMjkyIDgwLjA3ODJDNjI3LjA4NyA4MC4wNzgyIDYyNy43MjcgODAuOTA3MSA2MjcuMDg3IDgyLjAyMTJDNjE4LjY1OCA5OS4yMjIyIDYwNS43NzIgMTE0LjQ4OSA1OTMuMzY1IDExNC40ODlDNTg3LjYzNSAxMTQuNDg5IDU4NS4yNTIgMTExLjAyMiA1ODUuMjUyIDEwNi40NDFDNTg1LjI1MiAxMDMuOTQ2IDU4Ni4wNDcgMTAxLjAzMSA1ODcuMzE5IDk4LjExN0w2MDcuODM5IDQ1Ljk0MzZDNjA4LjYzMyA0NC4xNDMyIDYwOC4xNTUgNDIuODk1NSA2MDUuNDU3IDQyLjg5NTVINTk1LjQzMUM1OTQuNDc1IDQyLjg5NTUgNTkzLjk5NiA0Mi4zNDI5IDU5My45OTYgNDEuOTI0QzU5My45OTYgNDEuMzcxNSA1OTQuNzkxIDQwLjY3NjMgNTk2LjA2MyA0MC42NzYzQzYxMC44NTMgNDAuNjc2MyA2MTYuNzQ1IDM1LjY4NTMgNjIzLjEwNyAyMy4zMzI3QzYyMy40MjMgMjIuNjM3NSA2MjQuMjE3IDIyLjM2MTIgNjI0Ljg1OCAyMi4zNjEyQzYyNS42NTIgMjIuMzYxMiA2MjYuMTMgMjIuNzgwMSA2MjUuOTY4IDIzLjMzMjdMNjIwLjcxNiAzNi4yMzc5QzYxOS43NTkgMzguODc2IDYxOS45MjIgNDAuODE4OSA2MjMuMjYxIDQwLjgxODlDNjI4LjE4NyA0MC44MTg5IDYzMi45NjEgMzkuNzA0OCA2MzYuNDYyIDM5LjcwNDhDNjM3LjczNSAzOS43MDQ4IDYzOC4zNzUgNDAuNTMzNyA2MzguMzc1IDQxLjIyODlDNjM4LjM3NSA0Mi4wNTc3IDYzNy40MTkgNDMuMDI5MiA2MzUuNjY4IDQzLjAyOTJINjIyLjE1MUM2MjAuMDg0IDQzLjAyOTIgNjE4LjAxOCA0My43MjQzIDYxNy4wNjEgNDYuMjE5OEw1OTYuODU3IDk3Ljg0MDhDNTk2LjA2MyA5OS43ODM3IDU5NS4xMDYgMTAyLjQyMiA1OTUuMTA2IDEwNC4wODhINTk1LjExNVoiLz4KPHBhdGggZD0iTTY1My40OSA0Ny4xMTk3QzY0OS43ODYgNDcuMTE5NyA2NDIuODU0IDUyLjY1NDUgNjMxLjg4OCA3Mi4xNTUzQzYzMC45MTggNzMuODE2NiA2MzAuMjc4IDc0LjM2NzQgNjI5LjMwOSA3NC4zNjc0QzYyOC4zMzkgNzQuMzY3NCA2MjguMTg0IDczLjk0OTkgNjI4Ljk4OCA3Mi4yOTc0QzYzNy44NiA1Ni4yNTI2IDY0OS4zMDIgMzguODIxOSA2NTkuMTQzIDM4Ljk2NEM2NjUuNTkxIDM5LjEwNjIgNjY2LjcyNSA0Mi4wMDI0IDY2Ni41NiA0NS40NjcyQzY2Ni41NiA0OC4zNzI0IDY2NS40MzUgNTEuNjk1IDY2My4zMzIgNTYuODEyM0w2NDcuMjA3IDk2LjIzMTNDNjQ0LjYyOCAxMDIuNDU5IDY0NC40NjMgMTA2LjE5IDY0OC4wMTIgMTA2LjE5QzY1MS44ODEgMTA2LjMzMyA2NTcuNTI0IDEwMC43OTggNjY4LjMyNSA4MS4xNTQ5QzY2OS40NSA3OS40OTM2IDY2OS45MzUgNzguOTQyOCA2NzAuOTA0IDc5LjA3NkM2NzEuODc0IDc5LjA3NiA2NzIuMTk0IDc5LjQ5MzYgNjcxLjIyNSA4MS4xNTQ5QzY2Mi41MTggOTcuMTk5NyA2NTIuMjAxIDExNC42MyA2NDIuMzY5IDExNC40ODhDNjM2LjA3NyAxMTQuMzQ2IDYzNC43ODcgMTExLjQ1IDYzNC45NTIgMTA3Ljg1MkM2MzQuOTUyIDEwNS4wODkgNjM2LjA3NyAxMDEuNjI0IDYzOC4xOCA5Ni42NDg5TDY1NC4zMDQgNTcuMjI5OUM2NTYuODg0IDUwLjg2ODggNjU3LjA0OCA0Ny4yNzA3IDY1My41IDQ3LjEyODZMNjUzLjQ5IDQ3LjExOTdaTTY3MC4yNTUgOC45NDQ0NkM2NzQuOTI5IDguOTQ0NDYgNjc3Ljk5MyAxMS40MzIgNjc3Ljk5MyAxNS41ODA5QzY3Ny45OTMgMTkuNzI5OCA2NzQuOTI5IDIyLjIxNzQgNjcwLjI1NSAyMi4yMTc0QzY2NS41ODEgMjIuMjE3NCA2NjIuMTk3IDE5LjU4NzcgNjYyLjE5NyAxNS41ODA5QzY2Mi4xOTcgMTEuNTc0MiA2NjUuNDI2IDguOTQ0NDYgNjcwLjI1NSA4Ljk0NDQ2WiIvPgo8cGF0aCBkPSJNNjc3Ljk5MiA5OC44Mjg5QzY3Ny45OTIgODIuNjkzOSA2OTYuMTUgNjIuMTA5OCA3MTAuOTU3IDQ4LjQ3NjRDNzEzLjUwNCA0Ni4yNTE4IDcxMi41NDcgNDUuNDIwOSA3MTEuMTE5IDQ2LjI1MThDNzEwLjQ3OCA0Ni41Mjg4IDcwOC40MDkgNDcuNTAyNiA3MDYuODE5IDQ3LjUwMjZDNzAxLjU2MSA0Ny41MDI2IDY5NS44MzQgNDQuNzI0MSA2OTIuMzI5IDQ0LjcyNDFDNjkwLjA5NyA0NC43MjQxIDY4OC45ODYgNDUuOTc0OSA2ODguOTg2IDQ3LjUwMjZDNjg4Ljk4NiA1MC4yODExIDY5Mi42NDUgNTEuMzk3OCA2OTIuNjQ1IDU0LjU5NjJDNjkyLjY0NSA1Ni44MjA4IDY5MC43MyA1OC4zNDg2IDY4OC42NjEgNTguMzQ4NkM2ODYuOTA4IDU4LjM0ODYgNjg1LjE1NiA1Ny4zNzQ3IDY4NS4xNTYgNTQuMTc2M0M2ODUuMTU2IDUyLjUwNTcgNjg1Ljc5NyA0OS41ODQyIDY4Ny44NjYgNDUuOTY1OUM2OTAuMjUxIDQxLjUxNjggNjkzLjEyNCAzOS4yOTIyIDY5OC4zODEgMzkuMjkyMkM3MDIuMzY1IDM5LjI5MjIgNzA5LjIxMyA0MS42NTk3IDcxMi43MTggNDEuNjU5N0M3MTQuNzg3IDQxLjY1OTcgNzE3LjE4MSA0MC4xMzIgNzE4LjYwOSAzOC44ODEyQzcxOS43MiAzNy45MDc0IDcyMS45NTEgMzkuMzAxMSA3MjAuMzYxIDQwLjY4NTlDNzAzLjgwMiA1Ni42Nzc5IDY4Ny4zOTYgNzkuOTA2NSA2ODcuMzk2IDk2LjQ2MTNDNjg3LjM5NiAxMDMuMjc4IDY5MC45MDEgMTA3LjU5MyA2OTguNzA3IDEwNy41OTNDNzE0Ljk1IDEwNy41OTMgNzMzLjQyNCA3NC42MjY0IDczMy40MjQgNTcuNjYwNkM3MzMuNDI0IDUxLjM5NzggNzI5LjI4NyA0Ni4zOTQ4IDcyOS4yODcgNDIuNDk5NUM3MjkuMjg3IDQwLjU1MTkgNzMwLjI0NCAzOC40NjEzIDczMy41ODcgMzguNDYxM0M3MzcuNzI0IDM4LjQ2MTMgNzQwLjExOCA0MS42NTk3IDc0MC4xMTggNDcuMjI1NkM3NDAuMTE4IDc0LjM0OTUgNzEzLjgzOSAxMTUuMzg0IDY5Mi42NjMgMTE1LjM4NEM2ODMuNTg0IDExNS4zODQgNjc4LjAxIDExMC41MTUgNjc4LjAxIDk4LjgyODlINjc3Ljk5MloiLz4KPHBhdGggZD0iTTczOC4zMzUgOTYuNDI2MUM3MzguMzM1IDc0LjEyOTkgNzYwLjIxOCAzOC40NjEzIDc4Mi40MTkgMzguNDYxM0M3ODkuOTMxIDM4LjQ2MTMgNzk1LjA0MSA0MS44MDg5IDc5NS4wNDEgNDguMDc0NEM3OTUuMDQxIDU5LjM2MTIgNzgwLjY2MSA3My4yOTc1IDc1Ni41MzkgNzkuODQ5NEM3NTMuMDI0IDgwLjU0NzUgNzQ5LjY3MSA4My43NTE5IDc0OS4wMjcgODYuNjc4OEM3NDguMjMgOTAuMTYwNiA3NDcuOTEzIDkzLjM2NDkgNzQ3LjkxMyA5Ni4xNTc2Qzc0Ny45MTMgMTA0LjY2MSA3NTIuNTQzIDEwOC40MiA3NTkuMDk1IDEwOC40MkM3NjkuNzk2IDEwOC40MiA3NzkuODYzIDk3LjgzMTQgNzg5LjEyNCA4MC42OTA4Qzc5MC4yMzkgNzguNjA1MiA3OTIuNjQgNzkuNTcxOSA3OTEuNTE2IDgxLjUyMzJDNzgyLjcyNyA5Ni44NDY4IDc3MS4zOTEgMTE1LjM4NCA3NTUuMjUzIDExNS4zODRDNzQ0LjcxNCAxMTUuMzg0IDczOC4zMTcgMTA4LjI3NyA3MzguMzE3IDk2LjQzNTFMNzM4LjMzNSA5Ni40MjYxWk03NTYuODY2IDc4LjE3NTZDNzc2Ljk5MSA3Mi4zMjE4IDc4Ni40MTUgNTkuOTI1MSA3ODYuNDE1IDQ4LjM1MThDNzg2LjQxNSA0NS4wMDQzIDc4NS4zIDQxLjM4ODIgNzgwLjgyNCA0MS4zODgyQzc2OS40NzkgNDEuMzg4MiA3NTguNDYgNTcuOTczOSA3NTIuNTUyIDc0LjQxNjNDNzUxLjU5MiA3Ny4zNDMyIDc1My41MTMgNzkuMDE3IDc1Ni44NjYgNzguMTc1NloiLz4KPC9nPgo8L3N2Zz4K" width="796" height="145" alt="Grainpositive">
     <h2>함께할 파트너님의 연락을 기다려요</h2>
     <div class="clist">
       <div><span><small>MAIL</small><span class="v" id="c-mail">grainpositive@gmail.com</span></span><button class="copy" type="button" data-copy="c-mail">복사</button></div>
@@ -407,6 +534,28 @@ document.querySelectorAll('.copy').forEach(function(btn){
     links.forEach(function(a){var on=a.getAttribute('href')==='#'+cur;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
   }
   addEventListener('scroll',update,{passive:true});update();
+})();
+
+(function(){
+  var SCRIPT_URL="__SCRIPT_URL__";
+  var f=document.getElementById('sform'),msg=document.getElementById('smsg'),btn=document.getElementById('sbtn');
+  try{var ig=new URLSearchParams(location.search).get('ig');if(ig)document.getElementById('f-ig').value='@'+ig.replace(/^@/,'')}catch(e){}
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var d=new FormData(f);
+    if(d.get('website'))return;
+    var need=[['ig','인스타그램 계정'],['name','받는 분 성함'],['phone','연락처'],['address','주소']];
+    for(var i=0;i<need.length;i++){if(!String(d.get(need[i][0])||'').trim()){msg.textContent=need[i][1]+'을(를) 적어 주세요';f.elements[need[i][0]].focus();return}}
+    if(!/[0-9]{2,3}[- ]?[0-9]{3,4}[- ]?[0-9]{4}/.test(String(d.get('phone')))){msg.textContent='연락처를 다시 확인해 주세요';f.elements.phone.focus();return}
+    if(d.get('agree')!=='yes'){msg.textContent='개인정보 수집·이용에 동의해 주셔야 발송할 수 있어요';return}
+    if(SCRIPT_URL.indexOf('https://script.google.com/')!==0){msg.textContent='신청 접수 준비 중이에요. DM으로 알려주시면 바로 보내드릴게요!';return}
+    var body=new URLSearchParams();d.forEach(function(v,k){body.append(k,String(v).trim())});
+    btn.disabled=true;msg.textContent='보내는 중…';
+    fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:body}).then(function(){
+      f.hidden=true;document.getElementById('sdone').hidden=false;msg.textContent='';
+      document.getElementById('sdone').scrollIntoView({behavior:'smooth',block:'center'});
+    },function(){btn.disabled=false;msg.textContent='전송이 안 됐어요. 잠시 후 다시 눌러 주시거나 DM으로 알려 주세요.'});
+  });
 })();
 </script>
 
